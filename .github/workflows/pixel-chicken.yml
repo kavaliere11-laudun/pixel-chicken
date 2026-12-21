@@ -27,6 +27,13 @@ jobs:
       contents: write      # (only to put the pictures on the branch check)
     steps:
       - uses: actions/checkout@v4
+      - name: The newest Xcode on this Mac
+        # (21 Dec 2026, Apple's email ITMS-90725: from April 2027 uploads must use Xcode 27 / the iOS 27 SDK)
+        run: |
+          ls -d /Applications/Xcode*.app || true
+          NEW=$(ls -d /Applications/Xcode_*.app 2>/dev/null | grep -E 'Xcode_[0-9.]+\.app$' | sort -V | tail -n 1)
+          [ -n "$NEW" ] && sudo xcode-select -s "$NEW/Contents/Developer"
+          xcodebuild -version
       - name: Xcode and XcodeGen
         run: |
           mkdir -p shots
@@ -51,6 +58,7 @@ jobs:
             -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO build > shots/build-log.txt 2>&1 \
             || { grep -E "error:|warning: unre" shots/build-log.txt | head -n 60; tail -n 40 shots/build-log.txt; exit 1; }
           grep -c "warning:" shots/build-log.txt || true
+          plutil -p "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Info.plist" | grep -E "CFBundle(ShortVersionString|Version)" || true
           tail -n 5 shots/build-log.txt
       - name: Open it in English, then in French
         timeout-minutes: 10
@@ -107,6 +115,13 @@ jobs:
         run: |
           for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID; do [ -n "${!v}" ] || { echo "missing secret: $v"; exit 1; }; done
       - uses: actions/checkout@v4
+      - name: The newest Xcode on this Mac
+        # (21 Dec 2026, Apple's email ITMS-90725: from April 2027 uploads must use Xcode 27 / the iOS 27 SDK)
+        run: |
+          ls -d /Applications/Xcode*.app || true
+          NEW=$(ls -d /Applications/Xcode_*.app 2>/dev/null | grep -E 'Xcode_[0-9.]+\.app$' | sort -V | tail -n 1)
+          [ -n "$NEW" ] && sudo xcode-select -s "$NEW/Contents/Developer"
+          xcodebuild -version
       - name: The Xcode project
         run: |
           brew install xcodegen

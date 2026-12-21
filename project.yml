@@ -41,6 +41,8 @@ targets:
       path: App/Info.plist
       properties:
         CFBundleDisplayName: Pixel Chicken
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CFBundleLocalizations:
           - en
           - fr
@@ -86,6 +88,8 @@ targets:
       path: Widget/Info.plist
       properties:
         CFBundleDisplayName: Pixel Chicken
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CFBundleLocalizations:
           - en
           - fr
