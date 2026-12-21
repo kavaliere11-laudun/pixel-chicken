@@ -93,6 +93,12 @@ Every option can be switched off in `Features` at the top of `Shared/PixelArt.sw
 
 This project lives in its own public GitHub repository, `pixel-chicken`. Every push to `main` builds it on GitHub's Macs and opens it in English and French (pictures on the branch `check`). A push whose message has `[testflight]` signs it and sends it to TestFlight, using the App Store Connect key in the repository's secrets (Settings → Secrets and variables → Actions: `ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_KEY_P8`, `APPLE_TEAM_ID`). Keys and passwords never go in the code.
 
+## Tests and QA
+
+- **Unit tests** (`Tests/`, 41 tests): special days in each country (Easter, Mothering Sunday, Fête des mères with Pentecost, 29 February birthdays…), settings read back safely, the Coop Pass gate, Apple Weather conditions, her day (sleep, meals, one egg, rain, heat, Bonfire Night), every scene drawn at every widget size, and props never under her. They run on every push.
+- **French check** (`Tools/check_strings.py`): every text in the app has French. Runs on every push.
+- **QA personas** (`QA/PERSONAS.md`): Chloé (Paris, French, Coop Pass), Oliver (Manchester, free, small phone, rain), Maddie (11, Texas, child), Kenji (Sydney, dark mode, southern seasons) and Margaret (74, largest text). A push with `[qa]` in its message (or `[qa:chloe,maddie]`) photographs every scene on a simulator set up like their phone; the pictures go on the branch `qa-results`.
+
 ## Build it on a Mac (XcodeGen)
 
 1. `brew install xcodegen`
