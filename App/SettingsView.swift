@@ -41,7 +41,8 @@ struct SettingsView: View {
 
                 Section {
                     Toggle("Celebrate my birthday", isOn: $celebrateBirthday)
-                    if celebrateBirthday {
+                        .disabled(!pass.owned)
+                    if celebrateBirthday && pass.owned {
                         MonthDayPicker(value: $birthday)
                     }
                 } header: {
@@ -49,7 +50,6 @@ struct SettingsView: View {
                 } footer: {
                     Text("Balloons, a party hat and confetti all day.")
                 }
-                .disabled(!pass.owned)
 
                 Section {
                     ForEach(specialDays) { day in
@@ -70,16 +70,19 @@ struct SettingsView: View {
                     .onDelete { specialDays.remove(atOffsets: $0) }
 
                     Button {
-                        editing = SpecialDay(name: "", date: MonthDay(month: 1, day: 1), prop: .salmon)
+                        if pass.owned {
+                            editing = SpecialDay(name: "", date: MonthDay(month: 1, day: 1), prop: .salmon)
+                        } else {
+                            showPass = true      // part of the Coop Pass
+                        }
                     } label: {
-                        Label("Add a special day", systemImage: "plus")
+                        Label("Add a special day", systemImage: pass.owned ? "plus" : "lock.fill")
                     }
                 } header: {
                     Text("Your special days")
                 } footer: {
                     Text("A birthday, an anniversary… She'll celebrate it every year.")
                 }
-                .disabled(!pass.owned)
 
                 Section("About") {
                     Link("Privacy Policy", destination: Links.privacy)
