@@ -1,0 +1,1016 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "14 Juillet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "14 Juillet"
+          }
+        }
+      }
+    },
+    "A birthday cake 🎂": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un gâteau d'anniversaire 🎂"
+          }
+        }
+      }
+    },
+    "A birthday, an anniversary… She'll celebrate it every year.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un anniversaire, une date qui compte… Elle la fêtera chaque année."
+          }
+        }
+      }
+    },
+    "A pixel chicken that lives by the clock and your weather. Tap to feed it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une poule en pixels qui vit au rythme de l'heure et de votre météo. Touchez pour la nourrir."
+          }
+        }
+      }
+    },
+    "A present 🎁": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un cadeau 🎁"
+          }
+        }
+      }
+    },
+    "A salmon in a party hat 🐟": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un saumon avec un chapeau de fête 🐟"
+          }
+        }
+      }
+    },
+    "A tiny version of her scene, or a ring counting down to her next meal.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sa scène en tout petit, ou un anneau qui compte jusqu'à son prochain repas."
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À propos"
+          }
+        }
+      }
+    },
+    "Active. Thank you!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actif. Merci !"
+          }
+        }
+      }
+    },
+    "Add a special day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter un jour spécial"
+          }
+        }
+      }
+    },
+    "All the Lock Screen widgets": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les widgets de l'écran verrouillé"
+          }
+        }
+      }
+    },
+    "Ask a parent or guardian before you buy. Apple may ask them to approve it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demandez à un parent avant d'acheter. Apple peut lui demander de l'approuver."
+          }
+        }
+      }
+    },
+    "Balloons 🎈": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des ballons 🎈"
+          }
+        }
+      }
+    },
+    "Balloons, a party hat and confetti all day.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des ballons, un chapeau de fête et des confettis toute la journée."
+          }
+        }
+      }
+    },
+    "Birthdays and anniversaries, with a salmon, a cake, balloons, hearts or a present.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anniversaires et dates qui comptent, avec un saumon, un gâteau, des ballons, des cœurs ou un cadeau."
+          }
+        }
+      }
+    },
+    "Bonfire Night": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bonfire Night"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        }
+      }
+    },
+    "Celebrate my birthday": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fêter mon anniversaire"
+          }
+        }
+      }
+    },
+    "Chandeleur": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chandeleur"
+          }
+        }
+      }
+    },
+    "Chicken status": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelles de la poule"
+          }
+        }
+      }
+    },
+    "Christmas": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noël"
+          }
+        }
+      }
+    },
+    "Christmas Day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour de Noël"
+          }
+        }
+      }
+    },
+    "Cooling off": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se rafraîchit"
+          }
+        }
+      }
+    },
+    "Coop Pass": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pass Poulailler"
+          }
+        }
+      }
+    },
+    "Country": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pays"
+          }
+        }
+      }
+    },
+    "Day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Dusk": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soir"
+          }
+        }
+      }
+    },
+    "Easter": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pâques"
+          }
+        }
+      }
+    },
+    "Eating": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mange"
+          }
+        }
+      }
+    },
+    "Father's Day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fête des pères"
+          }
+        }
+      }
+    },
+    "Feed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nourrir"
+          }
+        }
+      }
+    },
+    "Feed the chicken": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nourrir la poule"
+          }
+        }
+      }
+    },
+    "Floating hearts ❤️": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des cœurs qui flottent ❤️"
+          }
+        }
+      }
+    },
+    "Fourth of July": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "4 juillet"
+          }
+        }
+      }
+    },
+    "France": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "France"
+          }
+        }
+      }
+    },
+    "Fête de la musique": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fête de la musique"
+          }
+        }
+      }
+    },
+    "Fête des mères": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fête des mères"
+          }
+        }
+      }
+    },
+    "Fête des pères": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fête des pères"
+          }
+        }
+      }
+    },
+    "Galette des rois": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Galette des rois"
+          }
+        }
+      }
+    },
+    "Get the Coop Pass": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenir le Pass Poulailler"
+          }
+        }
+      }
+    },
+    "Get the Coop Pass · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obtenir le Pass Poulailler · %@"
+          }
+        }
+      }
+    },
+    "Halloween": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halloween"
+          }
+        }
+      }
+    },
+    "Help and contact": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aide et contact"
+          }
+        }
+      }
+    },
+    "Henrietta": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cocotte"
+          }
+        }
+      }
+    },
+    "Her birthday": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son anniversaire"
+          }
+        }
+      }
+    },
+    "Laying an egg": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pond un œuf"
+          }
+        }
+      }
+    },
+    "Live": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En direct"
+          }
+        }
+      }
+    },
+    "Location is off, so the chicken can't see your weather. Turn it on in Settings → Privacy → Location Services → Pixel Chicken.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La localisation est désactivée, donc la poule ne voit pas votre météo. Activez-la dans Réglages → Confidentialité → Service de localisation → Pixel Chicken."
+          }
+        }
+      }
+    },
+    "Lock Screen widgets come with the Coop Pass. Tap to see it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les widgets de l'écran verrouillé sont inclus dans le Pass Poulailler. Touchez pour le voir."
+          }
+        }
+      }
+    },
+    "Month": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mois"
+          }
+        }
+      }
+    },
+    "Mother's Day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fête des mères"
+          }
+        }
+      }
+    },
+    "Mothering Sunday": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mothering Sunday"
+          }
+        }
+      }
+    },
+    "Name (e.g. Tom's birthday)": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom (ex. : anniversaire de Tom)"
+          }
+        }
+      }
+    },
+    "Name your chicken": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nommez votre poule"
+          }
+        }
+      }
+    },
+    "New Year": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvel An"
+          }
+        }
+      }
+    },
+    "Night": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuit"
+          }
+        }
+      }
+    },
+    "No Coop Pass found for this Apple Account.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun Pass Poulailler trouvé pour ce compte Apple."
+          }
+        }
+      }
+    },
+    "Now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenant"
+          }
+        }
+      }
+    },
+    "One-off purchase. No subscription.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achat unique. Pas d'abonnement."
+          }
+        }
+      }
+    },
+    "Ordinary day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour ordinaire"
+          }
+        }
+      }
+    },
+    "Pancake Day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pancake Day"
+          }
+        }
+      }
+    },
+    "Panorama · left half": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panorama · moitié gauche"
+          }
+        }
+      }
+    },
+    "Panorama · right half": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panorama · moitié droite"
+          }
+        }
+      }
+    },
+    "Pecking about": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picore"
+          }
+        }
+      }
+    },
+    "Pixel Chicken": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pixel Chicken"
+          }
+        }
+      }
+    },
+    "Poisson d'avril": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poisson d'avril"
+          }
+        }
+      }
+    },
+    "Preview": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperçu"
+          }
+        }
+      }
+    },
+    "Privacy Policy": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confidentialité"
+          }
+        }
+      }
+    },
+    "Put the left and right halves side by side for one wide scene.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Placez les moitiés gauche et droite côte à côte pour une grande scène."
+          }
+        }
+      }
+    },
+    "Restore Purchases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurer mes achats"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages"
+          }
+        }
+      }
+    },
+    "She celebrates the holidays of this country, like Pancake Day in the UK or the Galette des rois in France. New Year, Valentine's Day, Easter, Halloween and Christmas happen everywhere.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elle fête les jours spéciaux de ce pays, comme la galette des rois en France ou Pancake Day au Royaume-Uni. Nouvel An, Saint-Valentin, Pâques, Halloween et Noël sont fêtés partout."
+          }
+        }
+      }
+    },
+    "Sheltering": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'abrite"
+          }
+        }
+      }
+    },
+    "Sleeping": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dort"
+          }
+        }
+      }
+    },
+    "Somewhere else": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ailleurs"
+          }
+        }
+      }
+    },
+    "Special day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour spécial"
+          }
+        }
+      }
+    },
+    "Special day: %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jour spécial : %@"
+          }
+        }
+      }
+    },
+    "Special days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jours spéciaux"
+          }
+        }
+      }
+    },
+    "Tap her for a happy dance. Add the widget: touch and hold the Home Screen → Edit → Add Widget → Pixel Chicken. Tap the widget to feed her.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez-la pour une petite danse de joie. Pour ajouter le widget : maintenez le doigt sur l'écran d'accueil → Modifier → Ajouter un widget → Pixel Chicken. Touchez le widget pour la nourrir."
+          }
+        }
+      }
+    },
+    "Terms of Use": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conditions d'utilisation"
+          }
+        }
+      }
+    },
+    "The App Store couldn't confirm this purchase.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'App Store n'a pas pu confirmer cet achat."
+          }
+        }
+      }
+    },
+    "The Coop Pass isn't available right now. Please try again in a moment.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le Pass Poulailler n'est pas disponible pour le moment. Réessayez dans un instant."
+          }
+        }
+      }
+    },
+    "The mini scene, the meal ring and the two-piece panorama.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La mini-scène, l'anneau des repas et le panorama en deux parties."
+          }
+        }
+      }
+    },
+    "Time of day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moment de la journée"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aujourd'hui"
+          }
+        }
+      }
+    },
+    "United Kingdom": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Royaume-Uni"
+          }
+        }
+      }
+    },
+    "United States": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "États-Unis"
+          }
+        }
+      }
+    },
+    "Unlock Lock Screen widgets, your birthday and special days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Débloquer les widgets de l'écran verrouillé, votre anniversaire et vos jours spéciaux"
+          }
+        }
+      }
+    },
+    "Valentine's Day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saint-Valentin"
+          }
+        }
+      }
+    },
+    "Waiting for approval. The pass will unlock as soon as it's approved.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En attente d'approbation. Le pass se débloquera dès qu'il sera approuvé."
+          }
+        }
+      }
+    },
+    "Weather": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Météo"
+          }
+        }
+      }
+    },
+    "Weather data sources": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sources des données météo"
+          }
+        }
+      }
+    },
+    "With her": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec elle"
+          }
+        }
+      }
+    },
+    "Your Coop Pass is active. Thank you!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre Pass Poulailler est actif. Merci !"
+          }
+        }
+      }
+    },
+    "Your Coop Pass is back.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre Pass Poulailler est de retour."
+          }
+        }
+      }
+    },
+    "Your birthday": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre anniversaire"
+          }
+        }
+      }
+    },
+    "Your own special days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos propres jours spéciaux"
+          }
+        }
+      }
+    },
+    "Your special day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre jour spécial"
+          }
+        }
+      }
+    },
+    "Your special days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos jours spéciaux"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AppGroupID</key>
+	<string>$(APP_GROUP)</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Pixel Chicken</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>fr</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.widgetkit-extension</string>
+	</dict>
+	<key>NSWidgetUsesLocation</key>
+	<true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>PCEatG.ttf</string>
+		<string>PCEatK.ttf</string>
+		<string>PCEatO.ttf</string>
+		<string>PCEatP.ttf</string>
+		<string>PCEatR.ttf</string>
+		<string>PCEatW.ttf</string>
+		<string>PCIdleG.ttf</string>
+		<string>PCIdleK.ttf</string>
+		<string>PCIdleO.ttf</string>
+		<string>PCIdleP.ttf</string>
+		<string>PCIdleR.ttf</string>
+		<string>PCIdleW.ttf</string>
+		<string>PCPantG.ttf</string>
+		<string>PCPantK.ttf</string>
+		<string>PCPantO.ttf</string>
+		<string>PCPantP.ttf</string>
+		<string>PCPantR.ttf</string>
+		<string>PCPantW.ttf</string>
+		<string>PCRain.ttf</string>
+		<string>PCSitG.ttf</string>
+		<string>PCSitK.ttf</string>
+		<string>PCSitO.ttf</string>
+		<string>PCSitP.ttf</string>
+		<string>PCSitR.ttf</string>
+		<string>PCSitW.ttf</string>
+		<string>PCSnow.ttf</string>
+		<string>PCZzz.ttf</string>
+	</array>
+</dict>
+</plist>

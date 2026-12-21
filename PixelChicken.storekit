@@ -1,0 +1,34 @@
+{
+  "identifier" : "5C1E7A2B",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : true,
+      "internalID" : "6F3A9D14",
+      "localizations" : [
+        {
+          "description" : "Lock Screen widgets, your birthday and your own special days.",
+          "displayName" : "Coop Pass",
+          "locale" : "en_GB"
+        }
+      ],
+      "productID" : "com.audreybellegarde.pixelchicken.cooppass",
+      "referenceName" : "Coop Pass",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_locale" : "en_GB",
+    "_storefront" : "GBR"
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 2,
+    "minor" : 0
+  }
+}
