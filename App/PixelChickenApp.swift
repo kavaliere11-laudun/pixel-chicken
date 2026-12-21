@@ -4,7 +4,14 @@ import WidgetKit
 
 @main
 struct PixelChickenApp: App {
-    @StateObject private var pass = CoopPass()
+    @StateObject private var pass: CoopPass
+
+    init() {
+        #if DEBUG
+        DebugLaunch.applySettings()        // test builds only (QA personas)
+        #endif
+        _pass = StateObject(wrappedValue: CoopPass())
+    }
 
     var body: some Scene {
         WindowGroup {
@@ -99,6 +106,7 @@ struct ContentView: View {
     @State private var occasionChoice: Occasion.Today? = nil
     @State private var showSettings = false
     @State private var showPass = false
+    @State private var showGallery = false
     @AppStorage(Store.Key.name, store: Store.defaults) private var name = String(localized: "Henrietta")
     @EnvironmentObject private var pass: CoopPass
 
@@ -117,15 +125,30 @@ struct ContentView: View {
         }
         .sheet(isPresented: $showSettings, onDismiss: { baseKey = "" }) { SettingsView() }
         .sheet(isPresented: $showPass) { CoopPassView() }
+        #if DEBUG
+        .sheet(isPresented: $showGallery) {
+            WidgetGalleryView(sky: DebugLaunch.sky.flatMap(SkyPhase.init(rawValue:)) ?? (skyChoice == .now ? nil : base.state.sky),
+                              weather: DebugLaunch.weather.flatMap(WeatherKind.init(rawValue:)) ?? weatherChoice.kind,
+                              occasion: occasionChoice, liveWeather: world.weather)
+        }
+        #endif
         .onOpenURL { url in
             if url.host == "cooppass" { showPass = true }
         }
         .onAppear {
             #if DEBUG
             // Test builds only: `-PCScreen settings` or `-PCScreen pass` opens that screen, for the build check's pictures.
-            switch UserDefaults.standard.string(forKey: "PCScreen") {
-            case "settings": showSettings = true
+            if let s = DebugLaunch.sky, let c = SkyChoice(rawValue: s.capitalized) { skyChoice = c }
+            if let w = DebugLaunch.weather,
+               let c = WeatherChoice.allCases.first(where: { $0.kind?.rawValue == w || (w == "live" && $0 == .live) }) {
+                weatherChoice = c
+            }
+            if let o = DebugLaunch.occasion { occasionChoice = o }
+            updateBase()
+            switch DebugLaunch.screen {
+            case "settings", "editor": showSettings = true
             case "pass": showPass = true
+            case "gallery": showGallery = true
             default: break
             }
             #endif

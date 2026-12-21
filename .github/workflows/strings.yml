@@ -1,0 +1,14 @@
+# Every text in the app has a French version (Tools/check_strings.py). On GitHub's Linux computer: fast, and no Mac needed.
+name: French check
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  strings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 Tools/check_strings.py

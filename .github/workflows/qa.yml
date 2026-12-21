@@ -1,0 +1,45 @@
+# The QA personas (QA/PERSONAS.md): a push whose message has [qa] builds the test version of the app and runs the five
+# personas on GitHub's Mac, each on a freshly erased simulator set up like their own phone. [qa:chloe,maddie] runs only
+# those. Every scene's picture goes on the branch qa-results (replaced each time), where Claude reads them. No secrets.
+name: QA personas
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  personas:
+    if: contains(github.event.head_commit.message, '[qa')
+    runs-on: macos-26
+    timeout-minutes: 90
+    permissions:
+      contents: write      # (only to put the pictures on the branch qa-results)
+    steps:
+      - uses: actions/checkout@v4
+      - name: The newest Xcode on this Mac
+        run: |
+          NEW=$(ls -d /Applications/Xcode_*.app 2>/dev/null | grep -E 'Xcode_[0-9.]+\.app$' | sort -V | tail -n 1)
+          [ -n "$NEW" ] && sudo xcode-select -s "$NEW/Contents/Developer"
+          xcodebuild -version
+      - name: The test version of the app
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -project PixelChicken.xcodeproj -scheme PixelChicken -configuration Debug -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO build > build-log.txt 2>&1 \
+            || { grep -E "error:" build-log.txt | head -n 40; exit 1; }
+      - name: The personas
+        timeout-minutes: 60
+        env:
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          ONLY=$(printf '%s' "$MESSAGE" | sed -n 's/.*\[qa:\([a-z,]*\)\].*/\1/p')
+          python3 QA/run_personas.py "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app" qa "$ONLY"
+      - name: Keep the pictures on the branch qa-results
+        if: always()
+        working-directory: qa
+        run: |
+          echo "" >> README.md; echo "Run ${{ github.run_number }} (${{ github.run_id }}) of ${{ github.sha }}, $(date -u)" >> README.md
+          git init -q -b qa-results && git config user.name "Pixel Chicken QA" && git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -q -m "QA personas, run ${{ github.run_number }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" qa-results

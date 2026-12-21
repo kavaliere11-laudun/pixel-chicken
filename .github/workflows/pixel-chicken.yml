@@ -20,7 +20,7 @@ env:
   APP_GROUP: group.com.audreybellegarde.pixelchicken
 jobs:
   check:
-    if: "!contains(github.event.head_commit.message, '[testflight]')"
+    if: "!contains(github.event.head_commit.message, '[testflight]') && !contains(github.event.head_commit.message, '[qa')"
     runs-on: macos-26
     timeout-minutes: 40
     permissions:
@@ -60,6 +60,14 @@ jobs:
           grep -c "warning:" shots/build-log.txt || true
           plutil -p "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Info.plist" | grep -E "CFBundle(ShortVersionString|Version)" || true
           tail -n 5 shots/build-log.txt
+      - name: Unit tests (QA/../Tests)
+        timeout-minutes: 15
+        run: |
+          set -o pipefail
+          xcodebuild test -project PixelChicken.xcodeproj -scheme PixelChicken -destination "id=$UDID" \
+            -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO > shots/tests-log.txt 2>&1 \
+            || { grep -E "error|failed|XCTAssert" shots/tests-log.txt | head -n 60; exit 1; }
+          grep -E "Executed [0-9]+ tests" shots/tests-log.txt | tail -n 1
       - name: Open it in English, then in French
         timeout-minutes: 10
         run: |

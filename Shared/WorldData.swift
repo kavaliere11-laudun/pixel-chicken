@@ -8,7 +8,8 @@ enum Store {
     /// Set per build in Info.plist (AppGroupID = group.$(BUNDLE_PREFIX).pixelchicken).
     static let groupID = Bundle.main.object(forInfoDictionaryKey: "AppGroupID") as? String ?? ""
 
-    static var defaults: UserDefaults { UserDefaults(suiteName: groupID) ?? .standard }
+    /// (The unit tests have no App Group: they use the standard defaults.)
+    static var defaults: UserDefaults { groupID.isEmpty ? .standard : (UserDefaults(suiteName: groupID) ?? .standard) }
 
     enum Key {
         static let fedAt = "fedAt"

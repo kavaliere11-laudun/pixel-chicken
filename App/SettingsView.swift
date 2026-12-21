@@ -108,6 +108,13 @@ struct SettingsView: View {
                 }
             }
             .sheet(isPresented: $showPass) { CoopPassView() }
+            #if DEBUG
+            .onAppear {
+                if DebugLaunch.screen == "editor" {
+                    editing = specialDays.first ?? SpecialDay(name: "", date: MonthDay(month: 1, day: 1), prop: .salmon)
+                }
+            }
+            #endif
             .onChange(of: country) { _, value in Store.country = value; changed() }
             .onChange(of: celebrateBirthday) { _, on in Store.birthday = on ? birthday : nil; changed() }
             .onChange(of: birthday) { _, value in if celebrateBirthday { Store.birthday = value; changed() } }

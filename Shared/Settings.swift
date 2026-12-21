@@ -156,6 +156,12 @@ enum CoopPassRecord {
     /// Only a purchase Apple has signed and not refunded counts; the saved copy is never trusted on its own.
     @discardableResult
     static func verify() async -> Bool {
+        #if DEBUG
+        if let forced = UserDefaults.standard.string(forKey: "PCPass") {   // test builds only (QA personas)
+            Store.hasCoopPass = forced == "1"
+            return forced == "1"
+        }
+        #endif
         var has = false
         for await result in StoreKit.Transaction.currentEntitlements {
             if case .verified(let t) = result, t.productID == productID, t.revocationDate == nil { has = true }

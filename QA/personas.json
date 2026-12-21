@@ -1,0 +1,97 @@
+{
+  "about": "The people who test Pixel Chicken. Each one opens the test build on a simulator set up like their own iPhone, and every scene is photographed. Claude reads the pictures against each persona's checks (QA/PERSONAS.md). Scenes are launch options from App/DebugLaunch.swift.",
+  "personas": [
+    {
+      "id": "chloe",
+      "name": "Chloé, 34, Paris",
+      "device": ["iPhone 17 Pro", "iPhone 16 Pro"],
+      "language": "fr", "locale": "fr_FR", "appearance": "light", "textSize": "large",
+      "location": [48.8566, 2.3522],
+      "settings": ["-PCCountry", "france", "-PCPass", "1", "-PCBirthday", "3-14", "-PCSpecial", "9-9-cake-Anniversaire de Léo", "-PCAge", "adult", "-PCName", "Paillette"],
+      "scenes": [
+        {"name": "main", "args": []},
+        {"name": "settings", "args": ["-PCScreen", "settings"]},
+        {"name": "editor", "args": ["-PCScreen", "editor"]},
+        {"name": "pass-owned", "args": ["-PCScreen", "pass"]},
+        {"name": "galette", "args": ["-PCScreen", "gallery", "-PCOccasion", "galette", "-PCSky", "day", "-PCWeather", "clear"]},
+        {"name": "chandeleur", "args": ["-PCScreen", "gallery", "-PCOccasion", "chandeleur", "-PCSky", "day", "-PCWeather", "cloudy"]},
+        {"name": "poisson-avril", "args": ["-PCScreen", "gallery", "-PCOccasion", "aprilFool", "-PCSky", "day", "-PCWeather", "clear"]},
+        {"name": "fete-des-meres", "args": ["-PCScreen", "gallery", "-PCOccasion", "mothersDay", "-PCSky", "day", "-PCWeather", "clear"]},
+        {"name": "14-juillet-night", "args": ["-PCScreen", "gallery", "-PCOccasion", "quatorzeJuillet", "-PCSky", "night", "-PCWeather", "clear"]},
+        {"name": "special-cake", "args": ["-PCScreen", "gallery", "-PCOccasion", "special-cake", "-PCSky", "day", "-PCWeather", "clear"]},
+        {"name": "birthday", "args": ["-PCScreen", "gallery", "-PCOccasion", "yourBirthday", "-PCSky", "dusk", "-PCWeather", "clear"]}
+      ]
+    },
+    {
+      "id": "oliver",
+      "name": "Oliver, 41, Manchester",
+      "device": ["iPhone 16e", "iPhone SE (3rd generation)", "iPhone 17"],
+      "language": "en", "locale": "en_GB", "appearance": "light", "textSize": "large",
+      "location": [53.4808, -2.2426],
+      "settings": ["-PCCountry", "uk", "-PCPass", "0", "-PCAge", "adult"],
+      "scenes": [
+        {"name": "main-rain", "args": ["-PCSky", "day", "-PCWeather", "rain"]},
+        {"name": "settings-locked", "args": ["-PCScreen", "settings"]},
+        {"name": "pass-not-owned", "args": ["-PCScreen", "pass"]},
+        {"name": "rain", "args": ["-PCScreen", "gallery", "-PCSky", "day", "-PCWeather", "rain"]},
+        {"name": "thunder", "args": ["-PCScreen", "gallery", "-PCSky", "dusk", "-PCWeather", "thunder"]},
+        {"name": "snow", "args": ["-PCScreen", "gallery", "-PCSky", "day", "-PCWeather", "snow"]},
+        {"name": "pancake-day", "args": ["-PCScreen", "gallery", "-PCOccasion", "pancakeDay", "-PCSky", "day", "-PCWeather", "cloudy"]},
+        {"name": "mothering-sunday", "args": ["-PCScreen", "gallery", "-PCOccasion", "mothersDay", "-PCSky", "day", "-PCWeather", "drizzle"]},
+        {"name": "bonfire-night", "args": ["-PCScreen", "gallery", "-PCOccasion", "bonfire", "-PCSky", "night", "-PCWeather", "clear"]},
+        {"name": "christmas-snow", "args": ["-PCScreen", "gallery", "-PCOccasion", "christmas", "-PCSky", "night", "-PCWeather", "snow"]}
+      ]
+    },
+    {
+      "id": "maddie",
+      "name": "Maddie, 11, Austin (Texas)",
+      "device": ["iPhone 17", "iPhone 16"],
+      "language": "en", "locale": "en_US", "appearance": "light", "textSize": "large",
+      "location": [30.2672, -97.7431],
+      "settings": ["-PCCountry", "us", "-PCPass", "0", "-PCAge", "child", "-PCName", "Nugget"],
+      "scenes": [
+        {"name": "main", "args": ["-PCSky", "day", "-PCWeather", "hot"]},
+        {"name": "pass-ask-a-parent", "args": ["-PCScreen", "pass"]},
+        {"name": "settings", "args": ["-PCScreen", "settings"]},
+        {"name": "fourth-of-july-night", "args": ["-PCScreen", "gallery", "-PCOccasion", "fourthOfJuly", "-PCSky", "night", "-PCWeather", "clear"]},
+        {"name": "halloween-night", "args": ["-PCScreen", "gallery", "-PCOccasion", "halloween", "-PCSky", "night", "-PCWeather", "fog"]},
+        {"name": "mothers-day", "args": ["-PCScreen", "gallery", "-PCOccasion", "mothersDay", "-PCSky", "day", "-PCWeather", "clear"]},
+        {"name": "easter", "args": ["-PCScreen", "gallery", "-PCOccasion", "easter", "-PCSky", "day", "-PCWeather", "clear"]},
+        {"name": "valentine", "args": ["-PCScreen", "gallery", "-PCOccasion", "valentine", "-PCSky", "dusk", "-PCWeather", "clear"]}
+      ]
+    },
+    {
+      "id": "kenji",
+      "name": "Kenji, 29, Sydney",
+      "device": ["iPhone Air", "iPhone 17 Pro", "iPhone 16 Pro"],
+      "language": "en", "locale": "en_AU", "appearance": "dark", "textSize": "large",
+      "location": [-33.8688, 151.2093],
+      "settings": ["-PCCountry", "elsewhere", "-PCPass", "1", "-PCAge", "adult", "-PCLat", "-33.87", "-PCLon", "151.21", "-PCSpecial", "2-2-balloons-Mia's birthday"],
+      "scenes": [
+        {"name": "main-dark", "args": []},
+        {"name": "settings-dark", "args": ["-PCScreen", "settings"]},
+        {"name": "christmas-summer", "args": ["-PCScreen", "gallery", "-PCOccasion", "christmas", "-PCSky", "day", "-PCWeather", "clear"]},
+        {"name": "hot", "args": ["-PCScreen", "gallery", "-PCSky", "day", "-PCWeather", "hot"]},
+        {"name": "windy", "args": ["-PCScreen", "gallery", "-PCSky", "day", "-PCWeather", "windy"]},
+        {"name": "fog", "args": ["-PCScreen", "gallery", "-PCSky", "dawn", "-PCWeather", "fog"]},
+        {"name": "special-balloons", "args": ["-PCScreen", "gallery", "-PCOccasion", "special-balloons", "-PCSky", "day", "-PCWeather", "clear"]},
+        {"name": "her-birthday", "args": ["-PCScreen", "gallery", "-PCOccasion", "herBirthday", "-PCSky", "day", "-PCWeather", "clear"]}
+      ]
+    },
+    {
+      "id": "margaret",
+      "name": "Margaret, 74, Brighton (large text)",
+      "device": ["iPhone 17 Pro Max", "iPhone 16 Pro Max", "iPhone 17 Pro"],
+      "language": "en", "locale": "en_GB", "appearance": "light", "textSize": "accessibility-extra-extra-extra-large",
+      "location": [50.8225, -0.1372],
+      "settings": ["-PCCountry", "uk", "-PCPass", "1", "-PCAge", "adult", "-PCBirthday", "8-2", "-PCSpecial", "1-18-salmon-Grandson's birthday"],
+      "scenes": [
+        {"name": "main", "args": []},
+        {"name": "settings", "args": ["-PCScreen", "settings"]},
+        {"name": "editor", "args": ["-PCScreen", "editor"]},
+        {"name": "pass", "args": ["-PCScreen", "pass"]},
+        {"name": "special-salmon", "args": ["-PCScreen", "gallery", "-PCOccasion", "special-salmon", "-PCSky", "day", "-PCWeather", "clear"]}
+      ]
+    }
+  ]
+}

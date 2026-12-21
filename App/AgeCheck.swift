@@ -25,6 +25,12 @@ enum AgeCheck {
     }
 
     static func atStart() async {
+        #if DEBUG
+        if let forced = UserDefaults.standard.string(forKey: "PCAge") {   // test builds only (QA personas)
+            band = AgeBand(rawValue: forced)
+            return
+        }
+        #endif
         guard await required() else { return }
         if let b = await fromApple() {
             band = b
