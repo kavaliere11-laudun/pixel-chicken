@@ -120,6 +120,16 @@ struct ContentView: View {
         .onOpenURL { url in
             if url.host == "cooppass" { showPass = true }
         }
+        .onAppear {
+            #if DEBUG
+            // Test builds only: `-PCScreen settings` or `-PCScreen pass` opens that screen, for the build check's pictures.
+            switch UserDefaults.standard.string(forKey: "PCScreen") {
+            case "settings": showSettings = true
+            case "pass": showPass = true
+            default: break
+            }
+            #endif
+        }
     }
 
     private var page: some View {

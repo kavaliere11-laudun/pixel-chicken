@@ -59,14 +59,19 @@ jobs:
           ID=$BUNDLE_PREFIX.pixelchicken
           xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
           xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
-          xcrun simctl privacy "$UDID" grant location "$ID" || true
+          xcrun simctl location "$UDID" set 51.5074,-0.1278 || true      # (London, for the weather and the sun)
           for L in en fr; do
             xcrun simctl uninstall "$UDID" $ID || true
             xcrun simctl install "$UDID" "$APP"
+            xcrun simctl privacy "$UDID" grant location "$ID" || true    # (after installing, so no location question)
             LOC=en_GB; [ $L = fr ] && LOC=fr_FR
-            xcrun simctl launch "$UDID" $ID -AppleLanguages "($L)" -AppleLocale $LOC
-            sleep 8; xcrun simctl io "$UDID" screenshot shots/$L-1-app.png
-            xcrun simctl terminate "$UDID" $ID || true
+            N=1
+            for S in main settings pass; do
+              xcrun simctl launch "$UDID" $ID -AppleLanguages "($L)" -AppleLocale $LOC -PCScreen $S
+              sleep 8; xcrun simctl io "$UDID" screenshot shots/$L-$N-$S.png
+              xcrun simctl terminate "$UDID" $ID || true
+              N=$((N+1))
+            done
           done
           xcrun simctl spawn "$UDID" log show --last 5m --style compact --predicate 'process == "PixelChicken"' > shots/app-log.txt || true
       - name: Keep the pictures
