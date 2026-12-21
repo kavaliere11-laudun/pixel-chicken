@@ -559,6 +559,32 @@ enum SceneRenderer {
     static func coopX(cols: Int) -> Int { (cols - 24) / 2 }   // centred
     static func coopTop(rows: Int) -> Int { max(0, groundY(rows: rows) - 25) }
     static func shelterX(cols: Int) -> Int { coopX(cols: cols) + 4 }
+
+    /// Width of a special day's prop standing on the grass at the left (0 when there's none).
+    static func leftPropWidth(_ occasion: Occasion, _ prop: SpecialProp) -> Int {
+        switch occasion {
+        case .specialDay:
+            switch prop {
+            case .salmon: return Sprite.salmon[0].count
+            case .cake: return Sprite.cake[0].count
+            case .present: return Sprite.present[0].count
+            case .balloons, .hearts: return 0
+            }
+        case .herBirthday: return Sprite.cake[0].count
+        case .christmasDay: return Sprite.present[0].count
+        case .halloween: return Sprite.pumpkin[0].count
+        case .pancakeDay, .chandeleur: return Sprite.pan[0].count
+        default: return 0
+        }
+    }
+
+    /// Leftmost column she walks to, so she doesn't stand on the prop (QA, 21 Dec 2026: the salmon and the pan were
+    /// under her). On narrow widgets she still gets a few columns to wander, even if her tail touches the prop.
+    static func walkMinX(cols: Int, occasion: Occasion, prop: SpecialProp) -> Int {
+        let width = leftPropWidth(occasion, prop)
+        guard width > 0 else { return 1 }
+        return max(1, min(width + 2, max(1, cols - 17) - 6))
+    }
     static let bowlX = 1
     static let eatX = 6
     static func nestX(cols: Int) -> Int { cols - 10 }
@@ -839,9 +865,12 @@ enum SceneRenderer {
         let occ = Features.occasions ? s.occasion : .none
         let night = s.sky == .night
         if occ.fireworksAtNight && night {
-            let bursts: [(Int, Int, Character)] = [(cols / 4, 5, "I"), (cols * 2 / 3, 4, "Q"), (cols / 2, 9, "e"), (cols - 5, 7, "l")]
+            // Kept left of the moon (top right), and out of step so two or three are always bursting
+            // (QA, 21 Dec 2026: a burst sat on the moon and often only one showed).
+            let bursts: [(Int, Int, Character)] = [(cols / 5, 6, "I"), (cols * 2 / 5, 3, "Q"), (cols * 3 / 5, 8, "e"), (cols / 2, 11, "l")]
+            let phase = [0, 1, 3, 4]
             for (i, b) in bursts.enumerated() {
-                let r = (t + i * 3) % 6
+                let r = (t + phase[i]) % 6
                 guard r > 0, let c = Palette.color(b.2) else { continue }
                 for k in 0..<8 {
                     let a = Double(k) * .pi / 4

@@ -34,10 +34,10 @@ jobs:
           MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           ONLY=$(printf '%s' "$MESSAGE" | sed -n 's/.*\[qa:\([a-z,]*\)\].*/\1/p')
-          python3 QA/run_personas.py "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app" qa "$ONLY"
+          python3 QA/run_personas.py "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app" qa-shots "$ONLY"
       - name: Keep the pictures on the branch qa-results
         if: always()
-        working-directory: qa
+        working-directory: qa-shots
         run: |
           echo "" >> README.md; echo "Run ${{ github.run_number }} (${{ github.run_id }}) of ${{ github.sha }}, $(date -u)" >> README.md
           git init -q -b qa-results && git config user.name "Pixel Chicken QA" && git config user.email "actions@users.noreply.github.com"

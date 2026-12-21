@@ -19,6 +19,7 @@ struct SettingsView: View {
                     Picker("Country", selection: $country) {
                         ForEach(Country.allCases) { Text($0.label).tag($0) }
                     }
+                    .pickerStyle(.navigationLink)     // (QA: the menu cut "United Kingdom" at the largest text size)
                 } header: {
                     Text("Special days")
                 } footer: {
@@ -135,7 +136,7 @@ struct SpecialDayEditor: View {
     var body: some View {
         NavigationStack {
             Form {
-                TextField("Name (e.g. Tom's birthday)", text: $day.name)
+                TextField("Name (e.g. Tom's birthday)", text: $day.name, axis: .vertical)   // wraps at large text sizes
                 MonthDayPicker(value: $day.date)
                 Picker("With her", selection: $day.prop) {
                     ForEach(SpecialProp.allCases) { Text($0.label).tag($0) }

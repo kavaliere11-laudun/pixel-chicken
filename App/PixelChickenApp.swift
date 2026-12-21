@@ -174,6 +174,8 @@ struct ContentView: View {
 
                 HStack {
                     Label(base.activity.label, systemImage: "bird")
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.5)      // (QA: "Sleep-ing" split at the largest text size)
                     Spacer()
                     Text("🥚 \(DayPlan.eggCount(now: .now, weather: world.weather))")
                 }
@@ -225,7 +227,12 @@ struct ContentView: View {
         .onAppear { world.start() }
         .onReceive(timer) { _ in
             updateBase()
-            if base.activity == .wandering { chicken.step(cols: cols) } else { chicken.tick += 1 }
+            if base.activity == .wandering {
+                chicken.step(cols: cols, minX: SceneRenderer.walkMinX(cols: cols, occasion: base.state.occasion,
+                                                                      prop: base.state.specialProp))
+            } else {
+                chicken.tick += 1
+            }
         }
     }
 

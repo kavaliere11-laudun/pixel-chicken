@@ -72,3 +72,33 @@ final class DayPlanTests: StoreTestCase {
         XCTAssertFalse(DayPlan.feedingShow(from: s, cols: 68).isEmpty)
     }
 }
+
+/// QA, 21 Dec 2026: on special days she stood on the salmon, the cake or the pan.
+final class PropTests: StoreTestCase {
+    func testSheNeverStandsOnTheSalmonOnTheMediumWidget() {
+        Store.hasCoopPass = true
+        Store.specialDays = [SpecialDay(name: "S", date: MonthDay(month: 3, day: 10), prop: .salmon)]
+        let minX = SceneRenderer.walkMinX(cols: 68, occasion: .specialDay, prop: .salmon)
+        XCTAssertGreaterThan(minX, Sprite.salmon[0].count)
+        for minute in stride(from: 8 * 60, through: 18 * 60, by: 7) {
+            let r = DayPlan.state(at: date(2026, 3, 10, minute / 60, minute % 60), cols: 68, weather: nil, lastFed: nil,
+                                  calendar: london)
+            XCTAssertEqual(r.state.occasion, .specialDay)
+            if r.activity == .wandering { XCTAssertGreaterThanOrEqual(r.state.x, minX, "at \(minute / 60):\(minute % 60)") }
+        }
+    }
+
+    func testNarrowWidgetsStillLeaveRoomToWalk() {
+        for prop in SpecialProp.allCases {
+            let minX = SceneRenderer.walkMinX(cols: 32, occasion: .specialDay, prop: prop)
+            XCTAssertLessThan(minX, 32 - 17, "\(prop)")
+        }
+        XCTAssertEqual(SceneRenderer.walkMinX(cols: 68, occasion: .none, prop: .salmon), 1)
+    }
+
+    func testPreviewKeepsHerOffThePan() {
+        let s = DayPlan.preview(sky: .day, weather: .clear, cols: 68, date: date(2026, 2, 17),
+                                occasion: Occasion.Today(occasion: .pancakeDay), calendar: london).state
+        XCTAssertGreaterThan(s.x, Sprite.pan[0].count)
+    }
+}

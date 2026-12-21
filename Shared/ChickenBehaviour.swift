@@ -107,7 +107,8 @@ enum DayPlan {
         // On Father's Day the rooster stands on the right, so she keeps to the left.
         let maxX = ctx.occasion == .fathersDay ? max(1, cols - 33) : max(1, cols - 17)
 
-        var x = maxX / 2
+        let minX = SceneRenderer.walkMinX(cols: cols, occasion: ctx.occasion, prop: ctx.prop)
+        var x = max(minX, maxX / 2)
         var dir = -1
         var result = Result(state: SceneState(), activity: .wandering)
 
@@ -177,9 +178,9 @@ enum DayPlan {
                     s.frame = .look
                 } else {
                     if SceneRenderer.hash(m, ctx.day) < 0.15 { dir = -dir }
-                    x = min(max(x, 1), maxX)
+                    x = min(max(x, minX), maxX)
                     x += dir * walkStep
-                    if x <= 1 { x = 1; dir = 1 } else if x >= maxX { x = maxX; dir = -1 }
+                    if x <= minX { x = minX; dir = 1 } else if x >= maxX { x = maxX; dir = -1 }
                     s.frame = m % 2 == 0 ? .walk : .stand
                 }
                 if s.weather == .snow && Features.snow && s.frame == .stand { s.frame = .sit }   // puffed up
@@ -316,6 +317,9 @@ enum DayPlan {
             s.x = SceneRenderer.shadeX
             s.facingRight = true
         }
+        if activity == .wandering {
+            s.x = min(max(s.x, SceneRenderer.walkMinX(cols: cols, occasion: occ, prop: today.prop)), max(1, cols - 17))
+        }
         return Result(state: s, activity: activity)
     }
 }
@@ -374,7 +378,7 @@ struct LiveChicken {
         return s
     }
 
-    mutating func step(cols: Int) {
+    mutating func step(cols: Int, minX: Int = 1) {
         tick += 1
         if heart > 0 { heart -= 1 }
         eggs = eggs.compactMap { egg in
@@ -400,7 +404,7 @@ struct LiveChicken {
         case .walk:
             frame = tick % 4 < 2 ? .walk : .stand
             if tick % 2 == 0 { x += facingRight ? 1 : -1 }
-            if x <= 1 { x = 1; facingRight = true } else if x >= maxX { x = maxX; facingRight = false }
+            if x <= minX { x = minX; facingRight = true } else if x >= maxX { x = maxX; facingRight = false }
             timer -= 1
             if timer <= 0 {
                 let r = Double.random(in: 0..<1)
