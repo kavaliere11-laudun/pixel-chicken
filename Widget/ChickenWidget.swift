@@ -20,7 +20,6 @@ struct ChickenEntry: TimelineEntry {
     let date: Date
     let state: SceneState
     var activity: Activity = .wandering
-    var eggs = 0
     var name = String(localized: "Henrietta")
     /// Lock Screen widgets come with the Coop Pass (the widget gallery always shows them).
     var pass = true
@@ -56,7 +55,7 @@ struct Provider: TimelineProvider {
         #if DEBUG
         if let staged = StagedScene.current(cols: cols) {       // store and QA pictures only, never in a Release build
             completion(Timeline(entries: (0..<30).map {
-                ChickenEntry(date: .now.addingTimeInterval(Double($0) * 60), state: staged.state, activity: staged.activity, eggs: 3,
+                ChickenEntry(date: .now.addingTimeInterval(Double($0) * 60), state: staged.state, activity: staged.activity,
                              name: Store.chickenName, pass: true)
             }, policy: .never))
             return
@@ -81,7 +80,7 @@ struct Provider: TimelineProvider {
         func entry(_ d: Date) -> ChickenEntry {
             let r = DayPlan.state(at: d, cols: cols, weather: weather, lastFed: fedAt)
             return ChickenEntry(date: d, state: r.state, activity: r.activity,
-                                eggs: DayPlan.eggCount(now: d, weather: weather), name: name, pass: pass)
+                                name: name, pass: pass)
         }
 
         var entries: [ChickenEntry] = []
@@ -89,7 +88,7 @@ struct Provider: TimelineProvider {
         if let fedAt, now.timeIntervalSince(fedAt) < 15 {
             for (i, s) in DayPlan.feedingShow(from: current.state, cols: cols).enumerated() {
                 entries.append(ChickenEntry(date: now.addingTimeInterval(Double(i) * feedingSpacing), state: s,
-                                            activity: .eating, eggs: current.eggs, name: name, pass: pass))
+                                            activity: .eating, name: name, pass: pass))
             }
         } else {
             entries.append(current)
@@ -780,7 +779,7 @@ struct ChickenStatusView: View {
             }
             .containerBackground(for: .widget) { Color.clear }
         case .accessoryInline:
-            Text("🐔 \(entry.name) · \(entry.activity.label.lowercased()) · 🥚 \(entry.eggs)")
+            Text("🐔 \(entry.name) · \(entry.activity.label.lowercased())")
                 .containerBackground(for: .widget) { Color.clear }
         default:
             GeometryReader { geo in
@@ -871,7 +870,7 @@ struct ChickenWidgetBundle: WidgetBundle {
 extension ChickenEntry {
     static func sample(_ sky: SkyPhase, _ weather: WeatherKind, cols: Int) -> ChickenEntry {
         let r = DayPlan.preview(sky: sky, weather: weather, cols: cols, date: .now)
-        return ChickenEntry(date: .now, state: r.state, activity: r.activity, eggs: 3)
+        return ChickenEntry(date: .now, state: r.state, activity: r.activity)
     }
 }
 

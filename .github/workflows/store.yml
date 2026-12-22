@@ -1,6 +1,6 @@
 # The App Store pictures: a push whose message has [store] puts the real widgets on the Home Screen of Apple's largest
 # iPhone simulator (6.9 inches, 1320 x 2868), in English and in French, and photographs them with the app's own screens.
-# [store:en]: English only (a quick try); [store:lock]: the Lock Screen only; [store:scenes]: every scene too, at the widgets' sizes.
+# [store:en]: English only (a quick try); [store:lock]: the Lock Screen only; [store:app]: the app's own screens only; [store:scenes]: every scene too, at the widgets' sizes.
 # The pictures go on the branch store-shots (replaced each time). No secrets; nothing is sent to Apple.
 name: Store pictures
 on:
@@ -66,6 +66,7 @@ jobs:
                 pic "scene-$S" -PCScreen gallery -PCPass 1 -PCSky $K -PCWeather $W -PCOccasion $O
               done
             fi
+            [[ "$MESSAGE" == *'[store:app]'* ]] && continue
             ONLY=(); [[ "$MESSAGE" == *'[store:lock]'* ]] && ONLY=(-only-testing:StoreShots/StoreShots/test1LockScreen)
             TEST_RUNNER_SHOTS="$PWD/shots/$L" TEST_RUNNER_SHOTLANG=$L xcodebuild test-without-building -project PixelChicken.xcodeproj \
               -scheme StoreShots "${ONLY[@]}" -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" > shots/$L/test-log.txt 2>&1 || tail -n 25 shots/$L/test-log.txt

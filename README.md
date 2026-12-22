@@ -82,10 +82,10 @@ Without the pass they show a lock; tapping one opens the Coop Pass screen.
 
 - **Rectangular:** a tiny one-colour version of her scene (sun or moon, rain under a little roof, z's, nest with egg, food bowl).
 - **Round:** a ring that fills up until her next meal, with her in the middle.
-- **Inline:** her name, what she's doing and the egg count.
+- **Inline:** her name and what she's doing.
 - **Panorama (left half + right half):** two rectangular widgets you place side by side to make one wide scene across the Lock Screen. She wanders in one half at a time (never straddling the gap between them), with the sun or moon and her nest on the right.
 
-**The app:** live animation, a name field, the egg count, a Feed button, **Settings** (country, birthday, special days) and the **Coop Pass** screen. There's also a **Preview** section where you can choose any time of day, weather and special day, to see every scene without waiting for it.
+**The app:** live animation, a name field, what she's doing, a Feed button, **Settings** (country, birthday, special days) and the **Coop Pass** screen. There's also a **Preview** section where you can choose any time of day, weather and special day, to see every scene without waiting for it.
 
 Every option can be switched off in `Features` at the top of `Shared/PixelArt.swift`.
 

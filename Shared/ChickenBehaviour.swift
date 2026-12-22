@@ -276,17 +276,6 @@ enum DayPlan {
         return date.timeIntervalSince(prev) / next.timeIntervalSince(prev)
     }
 
-    /// Eggs laid since the app was first opened (one a day).
-    static func eggCount(now: Date, weather: WeatherSnapshot?, calendar: Calendar = .current) -> Int {
-        let first = calendar.startOfDay(for: Store.firstLaunch)
-        let today = calendar.startOfDay(for: now)
-        let pastDays = calendar.dateComponents([.day], from: first, to: today).day ?? 0
-        let ctx = DayContext(date: now, weather: weather, lastFed: nil, calendar: calendar)
-        let c = calendar.dateComponents([.hour, .minute], from: now)
-        let m = (c.hour ?? 0) * 60 + (c.minute ?? 0)
-        return max(0, pastDays) + (m >= ctx.eggMinute + 3 ? 1 : 0)
-    }
-
     /// A one-off scene for the app's preview switches (any sky × any weather).
     static func preview(sky: SkyPhase, weather: WeatherKind, cols: Int, date: Date, occasion: Occasion.Today? = nil,
                         calendar: Calendar = .current) -> Result {

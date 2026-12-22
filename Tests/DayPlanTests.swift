@@ -47,12 +47,6 @@ final class DayPlanTests: StoreTestCase {
         XCTAssertEqual(layings, 1)
     }
 
-    func testEggCount() {
-        Store.defaults.set(date(2026, 3, 8, 9), forKey: Store.Key.firstLaunch)
-        XCTAssertEqual(DayPlan.eggCount(now: date(2026, 3, 10, 23, 59), weather: nil, calendar: london), 3)
-        XCTAssertEqual(DayPlan.eggCount(now: date(2026, 3, 10, 0, 30), weather: nil, calendar: london), 2)
-    }
-
     func rainyDay(_ d: Date, _ kind: WeatherKind) -> WeatherSnapshot {
         let start = london.startOfDay(for: d)
         let hours = (0..<24).map { HourForecast(time: start.addingTimeInterval(Double($0) * 3600), kind: kind, temperature: 28) }

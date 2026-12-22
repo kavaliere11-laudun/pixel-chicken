@@ -20,7 +20,7 @@ def keys_in_code():
         src = path.read_text()
         for m in [*UI.finditer(src), *PERK_DETAIL.finditer(src)]:
             k = re.sub(r"\\\([^)]*\)+", "%@", m.group(1))      # "\(x)" → %@, as Xcode keys them
-            if k in SKIP or re.fullmatch(r"[\W\d%@]*", k) or k.startswith("🐔") or k.startswith("🥚"):
+            if k in SKIP or re.fullmatch(r"[\W\d%@]*", k) or k.startswith("🐔"):
                 continue
             found.add(k)
     # the preview switches' labels (shown through LocalizedStringKey(rawValue))

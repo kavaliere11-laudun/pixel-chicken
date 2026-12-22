@@ -196,14 +196,10 @@ struct ContentView: View {
                     .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
                     .onTapGesture { if base.activity == .wandering { chicken.cheer() } }
 
-                HStack {
-                    Label { Text(verbatim: base.activity.label) } icon: { ActivityIcon(activity: base.activity) }
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.5)      // (QA: "Sleep-ing" split at the largest text size)
-                    Spacer()
-                    Text("🥚 \(DayPlan.eggCount(now: .now, weather: world.weather))")
-                }
-                .font(.subheadline.monospaced())
+                Label { Text(verbatim: base.activity.label) } icon: { ActivityIcon(activity: base.activity) }
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.5)      // (QA: "Sleep-ing" split at the largest text size)
+                    .font(.subheadline.monospaced())
 
                 Button {
                     chicken.feed()
