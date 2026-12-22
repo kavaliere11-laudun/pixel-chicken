@@ -74,8 +74,16 @@ final class StoreShots: XCTestCase {
         XCUIDevice.shared.press(.home); sleep(3)
         lockAndWake()
         trace("lock")
-        at(0.5, 0.45).press(forDuration: 2.5); sleep(3)
-        tap(["Customize", "Customise", "Personnaliser"], wait: 4); sleep(2)
+        let editing = springboard.descendants(matching: .any)["editing-done"].firstMatch
+        for i in 0..<5 where !editing.exists {           // (the long press isn't always taken)
+            at(0.5, 0.55).press(forDuration: 2.5 + Double(i % 2)); sleep(2)
+            tap(["Customize", "Customise", "Personnaliser"], wait: 7)
+            if !editing.waitForExistence(timeout: 5) {
+                trace("lock-try\(i)")
+                if i > 0 { lockAndWake() }
+            }
+        }
+        sleep(2)
         trace("lock-editor")
         at(0.5, 0.795).tap(); sleep(4)
         trace("lock-widgets")
