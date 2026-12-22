@@ -9,7 +9,7 @@ import DeclaredAgeRange
 /// ask an app to read the age range the App Store holds for the person on the device.
 /// Where the law asks for it, it's read at each start (Apple remembers the answer, so the sheet doesn't come back each time).
 /// Not shared there: treated as a child (the safe side) until it is.
-/// Only the band is kept, on this phone; never an age or a birth date, and nothing is sent anywhere.
+/// Only the band is used, while the app is open; never an age or a birth date. Nothing is saved or sent anywhere.
 /// What it decides: under 18, the Coop Pass screen asks them to check with a parent first (Apple's Ask to Buy does the rest).
 enum AgeBand: String {
     case child, teen, adult
@@ -17,14 +17,13 @@ enum AgeBand: String {
 
 @MainActor
 enum AgeCheck {
-    private static let key = "ageBand"
+    private static let oldKey = "ageBand"      // where test builds up to 1.0 (12) saved it
 
-    static var band: AgeBand? {
-        get { Store.defaults.string(forKey: key).flatMap(AgeBand.init(rawValue:)) }   // anything else reads as unknown
-        set { Store.defaults.set(newValue?.rawValue, forKey: key) }
-    }
+    /// In memory only, gone when the app closes: Texas asks for age data to be deleted once it has been used.
+    private(set) static var band: AgeBand?
 
     static func atStart() async {
+        Store.defaults.removeObject(forKey: oldKey)
         #if DEBUG
         if let forced = UserDefaults.standard.string(forKey: "PCAge") {   // test builds only (QA personas)
             band = AgeBand(rawValue: forced)
