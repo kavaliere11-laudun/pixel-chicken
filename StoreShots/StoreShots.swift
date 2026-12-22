@@ -102,17 +102,20 @@ final class StoreShots: XCTestCase {
                 let w = springboard.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@ OR label CONTAINS %@", names[0], names[1])).firstMatch
                 if w.exists && w.frame.midX > 0 && w.frame.midX < springboard.frame.width {
                     trace("lock-found")
-                    // the name sits under its picture
-                    w.coordinate(withNormalizedOffset: .init(dx: 0.5, dy: 0)).withOffset(.init(dx: 0, dy: w.frame.height > 60 ? 40 : -45)).tap()
+                    at(0.5, 0.706).tap()                 // her picture, under the name
                     sleep(3); break
                 }
                 at(0.85, 0.8).press(forDuration: 0.05, thenDragTo: at(0.2, 0.8)); sleep(2)
             }
             trace("lock-added")
         }
-        tap(["Close", "Fermer", "close"], wait: 3)
+        at(0.905, 0.477).tap(); sleep(2)                  // back to the list, then the list away
+        trace("lock-list")
+        at(0.5, 0.468).press(forDuration: 0.05, thenDragTo: at(0.5, 0.97)); sleep(2)
+        if !editing.exists { at(0.5, 0.2).tap(); sleep(2) }
         trace("lock-closed")
-        tap(["Done", "OK", "Terminé"], wait: 4); sleep(3)
+        if editing.exists { editing.tap() }
+        sleep(4)
         trace("lock-set")
         tap(["Set as Wallpaper Pair", "Définir comme paire de fonds d’écran", "Définir en tant que paire"], wait: 3); sleep(4)
         XCUIDevice.shared.press(.home); sleep(3)

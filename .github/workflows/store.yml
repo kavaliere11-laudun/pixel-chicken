@@ -1,6 +1,6 @@
 # The App Store pictures: a push whose message has [store] puts the real widgets on the Home Screen of Apple's largest
 # iPhone simulator (6.9 inches, 1320 x 2868), in English and in French, and photographs them with the app's own screens.
-# [store:en]: English only (a quick try); [store:scenes]: every scene too, at the widgets' sizes.
+# [store:en]: English only (a quick try); [store:lock]: the Lock Screen only; [store:scenes]: every scene too, at the widgets' sizes.
 # The pictures go on the branch store-shots (replaced each time). No secrets; nothing is sent to Apple.
 name: Store pictures
 on:
@@ -56,7 +56,7 @@ jobs:
             xcrun simctl install "$UDID" "$APP"; xcrun simctl privacy "$UDID" grant location $ID || true
             A="-AppleLanguages ($L) -AppleLocale $LOC -PCCountry $C"
             pic() { N=$1; shift; xcrun simctl launch "$UDID" $ID $A "$@" >/dev/null; sleep 7; xcrun simctl io "$UDID" screenshot "shots/$L/app-$N.png"; xcrun simctl terminate "$UDID" $ID || true; }
-            pic main -PCScreen main -PCSky day -PCWeather clear -PCOccasion $([ $L = fr ] && echo galette || echo pancakeDay)
+            pic main -PCScreen main -PCSky day -PCWeather clear -PCOccasion $([ $L = fr ] && echo chandeleur || echo pancakeDay)
             pic settings -PCScreen settings -PCPass 1 -PCBirthday 5-20
             pic pass -PCScreen pass -PCPass 0
             if [ $L = en ] && [[ "$MESSAGE" == *'[store:scenes]'* ]]; then
@@ -66,8 +66,9 @@ jobs:
                 pic "scene-$S" -PCScreen gallery -PCPass 1 -PCSky $K -PCWeather $W -PCOccasion $O
               done
             fi
+            ONLY=(); [[ "$MESSAGE" == *'[store:lock]'* ]] && ONLY=(-only-testing:StoreShots/StoreShots/test1LockScreen)
             TEST_RUNNER_SHOTS="$PWD/shots/$L" TEST_RUNNER_SHOTLANG=$L xcodebuild test-without-building -project PixelChicken.xcodeproj \
-              -scheme StoreShots -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" > shots/$L/test-log.txt 2>&1 || tail -n 25 shots/$L/test-log.txt
+              -scheme StoreShots "${ONLY[@]+"${ONLY[@]}"}" -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" > shots/$L/test-log.txt 2>&1 || tail -n 25 shots/$L/test-log.txt
           done
           ls -R shots | head -90
       - name: Keep the pictures on the branch store-shots
