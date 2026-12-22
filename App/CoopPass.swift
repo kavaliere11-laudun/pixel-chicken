@@ -116,6 +116,19 @@ struct CoopPassView: View {
                             .font(.headline)
                             .foregroundStyle(.green)
                     } else {
+                        // Before the button and set apart: California (Business and Professions Code 17500.6) wants
+                        // buyers told that a digital purchase is a licence, with a link to its terms.
+                        VStack(spacing: 4) {
+                            Text("Buying the Coop Pass gives you a licence to use it in Pixel Chicken, not ownership of it.")
+                                .multilineTextAlignment(.center)
+                                .fixedSize(horizontal: false, vertical: true)
+                            Link("Read the licence terms", destination: Links.terms)
+                        }
+                        .font(.subheadline)
+                        .padding(12)
+                        .frame(maxWidth: .infinity)
+                        .overlay(RoundedRectangle(cornerRadius: 12, style: .continuous).stroke(.secondary.opacity(0.5)))
+
                         Button {
                             Task { await pass.buy() }
                         } label: {

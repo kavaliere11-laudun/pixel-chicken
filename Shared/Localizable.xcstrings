@@ -161,6 +161,16 @@
         }
       }
     },
+    "Buying the Coop Pass gives you a licence to use it in Pixel Chicken, not ownership of it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En achetant le Pass Poulailler, vous obtenez une licence pour l’utiliser dans Pixel Chicken. Vous n’en devenez pas propriétaire."
+          }
+        }
+      }
+    },
     "Cancel": {
       "localizations": {
         "fr": {
@@ -717,6 +727,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Placez les moitiés gauche et droite côte à côte pour une grande scène."
+          }
+        }
+      }
+    },
+    "Read the licence terms": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire les conditions de la licence"
           }
         }
       }
