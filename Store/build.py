@@ -39,7 +39,7 @@ def grid(items,top=640):
     for i,(img,l) in enumerate(items): o+=tile(img,70+(i%2)*(w+60),top+(i//2)*(w*34/32+62),w,l)
     return o
 T={
-'en':dict(home='A pixel chicken for<br>your Home Screen',clock='Up with the sun,<br>asleep at night',weather='She feels your<br>real weather',days='She dresses up<br>for the holidays',app='Name her, feed her,<br>find her eggs',lock='On your<br>Lock Screen too',badge='With the Coop Pass, a one-off purchase',
+'en':dict(home='A pixel chicken for<br>your Home Screen',clock='Up with the sun,<br>asleep at night',weather='She feels your<br>real weather',days='She dresses up<br>for the holidays',app='Feed her and<br>find her eggs',lock='On your<br>Lock Screen too',badge='With the Coop Pass, a one-off purchase',
   c=['Day','Dusk','Night'],w=['Sun','Rain','Snow','Heatwave','Wind','Storm'],
   d=[('day.clear.pancakeDay','Pancake Day'),('day.clear.easter','Easter'),('dusk.clear.halloween','Halloween'),('day.clear.valentine','Valentine’s'),('day.snow.christmas','Christmas'),('night.clear.newYear','New Year')]),
 'fr':dict(home='Une poule en pixels<br>sur votre écran',clock='Debout le jour,<br>au lit la nuit',weather='Elle vit au rythme<br>de votre météo',days='Elle se déguise<br>pour les fêtes',app='Nourrissez-la,<br>trouvez ses œufs',lock='Aussi sur<br>l’écran verrouillé',badge='Avec le Pass Poulailler, achat unique',
