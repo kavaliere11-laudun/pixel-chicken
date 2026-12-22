@@ -25,6 +25,30 @@ struct PixelChickenApp: App {
     }
 }
 
+/// The chicken herself, doing what the words beside her say. (Audrey, 22 Dec 2026: Apple's flying bird wasn't relevant.)
+struct ActivityIcon: View {
+    let activity: Activity
+
+    var body: some View {
+        Self.picture(activity).image
+            .frame(width: 24, height: 24)
+            .accessibilityHidden(true)
+    }
+
+    static func picture(_ activity: Activity) -> PixelGrid {
+        var g = PixelGrid(cols: 18, rows: 18)
+        let sprite: [String]
+        switch activity {
+        case .sleeping: sprite = Sprite.sleep
+        case .wandering, .eating: sprite = Sprite.peck
+        case .laying, .sheltering: sprite = Sprite.sit
+        case .coolingOff: sprite = Sprite.pant
+        }
+        g.blit(sprite, x: 1, y: 1, outline: Palette.outline)
+        return g
+    }
+}
+
 // MARK: - Location → weather
 
 @MainActor
@@ -173,7 +197,7 @@ struct ContentView: View {
                     .onTapGesture { if base.activity == .wandering { chicken.cheer() } }
 
                 HStack {
-                    Label(base.activity.label, systemImage: "bird")
+                    Label { Text(verbatim: base.activity.label) } icon: { ActivityIcon(activity: base.activity) }
                         .lineLimit(1)
                         .minimumScaleFactor(0.5)      // (QA: "Sleep-ing" split at the largest text size)
                     Spacer()
