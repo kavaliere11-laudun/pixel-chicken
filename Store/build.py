@@ -39,10 +39,10 @@ def grid(items,top=640):
     for i,(img,l) in enumerate(items): o+=tile(img,70+(i%2)*(w+60),top+(i//2)*(w*34/32+62),w,l)
     return o
 T={
-'en':dict(home='A pixel chicken for<br>your Home Screen',clock='Up with the sun,<br>asleep at night',weather='She feels your<br>real weather',days='She dresses up<br>for the holidays',app='Give her a name<br>and some seeds',lock='On your<br>Lock Screen too',badge='With the Coop Pass, a one-off purchase',
+'en':dict(home='A pixel chicken for<br>your Home Screen',clock='Up with the sun,<br>asleep at night',weather='She feels your<br>real weather',days='She dresses up<br>for the holidays',app='Give her a name<br>and some seeds',lock='On your<br>Lock Screen too',own='Add your own<br>special days',o=['Your birthday','Mum’s birthday','The cat’s big day'],badge='With the Coop Pass, a one-off purchase',
   c=['Day','Dusk','Night'],w=['Sun','Rain','Snow','Heatwave','Wind','Storm'],
   d=[('day.clear.pancakeDay','Pancake Day'),('day.clear.easter','Easter'),('dusk.clear.halloween','Halloween'),('day.clear.valentine','Valentine’s'),('day.snow.christmas','Christmas'),('night.clear.newYear','New Year')]),
-'fr':dict(home='Une poule en pixels<br>sur votre écran',clock='Debout le jour,<br>au lit la nuit',weather='Elle vit au rythme<br>de votre météo',days='Elle se déguise<br>pour les fêtes',app='Donnez-lui un nom<br>et des graines',lock='Aussi sur<br>l’écran verrouillé',badge='Avec le Pass Poulailler, achat unique',
+'fr':dict(home='Une poule en pixels<br>sur votre écran',clock='Debout le jour,<br>au lit la nuit',weather='Elle vit au rythme<br>de votre météo',days='Elle se déguise<br>pour les fêtes',app='Donnez-lui un nom<br>et des graines',lock='Aussi sur<br>l’écran verrouillé',own='Ajoutez vos<br>jours spéciaux',o=['Votre anniversaire','La fête de maman','Le jour du chat'],badge='Avec le Pass Poulailler, achat unique',
   c=['Le jour','Le soir','La nuit'],w=['Soleil','Pluie','Neige','Canicule','Vent','Orage'],
   d=[('fr-galette','Galette des rois'),('fr-chandeleur','Chandeleur'),('fr-poisson','1er avril'),('day.clear.easter','Pâques'),('dusk.clear.halloween','Halloween'),('day.snow.christmas','Noël')])}
 def panels(L):
@@ -54,6 +54,8 @@ def panels(L):
     yield '3-weather','grey',t['weather'],grid(zip(w,t['w']))
     yield '4-holidays','lilac',t['days'],grid(t['d'])
     yield '5-app','day',t['app'],phone(s('app'),560)
+    o=t['o']
+    yield '7-special','dusk',t['own'],tile('day.clear.yourBirthday',285,590,750,o[0])+tile('day.clear.special-cake',70,1490,560,o[1])+tile('day.clear.special-salmon',690,1490,560,o[2])+f'<div class=badge style="top:2330px">{t["badge"]}</div>'
     if os.path.exists(H+f'shots/{L}-lock.png'):
         zoom=f'<img style="position:absolute;left:60px;top:1500px;width:1200px;border-radius:44px;box-shadow:0 0 0 10px #1B1B2A,0 26px 0 rgba(27,27,42,.28)" src="{u(f"shots/{L}-strip.png")}">'
         yield '6-lock','night',t['lock'],phone(s('lock'),560)+zoom+f'<div class=badge style="top:2660px">{t["badge"]}</div>'
