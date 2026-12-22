@@ -68,7 +68,7 @@ jobs:
             fi
             ONLY=(); [[ "$MESSAGE" == *'[store:lock]'* ]] && ONLY=(-only-testing:StoreShots/StoreShots/test1LockScreen)
             TEST_RUNNER_SHOTS="$PWD/shots/$L" TEST_RUNNER_SHOTLANG=$L xcodebuild test-without-building -project PixelChicken.xcodeproj \
-              -scheme StoreShots "${ONLY[@]+"${ONLY[@]}"}" -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" > shots/$L/test-log.txt 2>&1 || tail -n 25 shots/$L/test-log.txt
+              -scheme StoreShots "${ONLY[@]}" -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" > shots/$L/test-log.txt 2>&1 || tail -n 25 shots/$L/test-log.txt
           done
           ls -R shots | head -90
       - name: Keep the pictures on the branch store-shots
