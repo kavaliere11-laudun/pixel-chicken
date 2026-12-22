@@ -1,0 +1,76 @@
+# The App Store pictures: a push whose message has [store] puts the real widgets on the Home Screen of Apple's largest
+# iPhone simulator (6.9 inches, 1320 x 2868), in English and in French, and photographs them with the app's own screens.
+# The pictures go on the branch store-shots (replaced each time). No secrets; nothing is sent to Apple.
+name: Store pictures
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+env:
+  BUNDLE_PREFIX: com.audreybellegarde
+jobs:
+  pictures:
+    if: contains(github.event.head_commit.message, '[store')
+    runs-on: macos-26
+    timeout-minutes: 80
+    permissions:
+      contents: write      # (only to put the pictures on the branch store-shots)
+    steps:
+      - uses: actions/checkout@v4
+      - name: The newest Xcode on this Mac
+        run: |
+          NEW=$(ls -d /Applications/Xcode_*.app 2>/dev/null | grep -E 'Xcode_[0-9.]+\.app$' | sort -V | tail -n 1)
+          [ -n "$NEW" ] && sudo xcode-select -s "$NEW/Contents/Developer"
+          xcodebuild -version; brew install xcodegen; xcodegen generate
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          d = json.load(sys.stdin)["devices"]
+          p = [x for rt, xs in d.items() if "iOS" in rt for x in xs if x["name"] in ("iPhone 17 Pro Max", "iPhone 16 Pro Max")]
+          print(p[-1]["udid"])')
+          echo "UDID=$UDID" >> "$GITHUB_ENV"; xcrun simctl list devices | grep "$UDID"
+      - name: Build (signed for the simulator only, so the app and its widget share their settings)
+        run: |
+          mkdir -p shots/en/trace shots/fr/trace
+          xcodebuild build-for-testing -project PixelChicken.xcodeproj -scheme StoreShots -configuration Debug \
+            -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual \
+            CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=YES > shots/build-log.txt 2>&1 \
+            || { grep -E "error:" shots/build-log.txt | head -n 40; tail -n 20 shots/build-log.txt; exit 1; }
+      - name: The pictures
+        timeout-minutes: 60
+        run: |
+          APP="$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app"; ID=$BUNDLE_PREFIX.pixelchicken
+          for L in en fr; do
+            LOC=en_GB; C=uk; [ $L = fr ] && LOC=fr_FR && C=france
+            xcrun simctl shutdown "$UDID" || true; xcrun simctl erase "$UDID"
+            xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+            xcrun simctl spawn "$UDID" defaults write -g AppleLanguages -array $L
+            xcrun simctl spawn "$UDID" defaults write -g AppleLocale -string $LOC
+            xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID" -b
+            xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
+            xcrun simctl location "$UDID" set 51.5074,-0.1278 || true
+            xcrun simctl install "$UDID" "$APP"; xcrun simctl privacy "$UDID" grant location $ID || true
+            A="-AppleLanguages ($L) -AppleLocale $LOC -PCCountry $C"
+            pic() { N=$1; shift; xcrun simctl launch "$UDID" $ID $A "$@" >/dev/null; sleep 7; xcrun simctl io "$UDID" screenshot "shots/$L/app-$N.png"; xcrun simctl terminate "$UDID" $ID || true; }
+            pic main -PCScreen main -PCSky day -PCWeather clear -PCOccasion none
+            pic settings -PCScreen settings -PCPass 1 -PCBirthday 5-20
+            pic pass -PCScreen pass -PCPass 0
+            if [ $L = en ]; then
+              for S in day.clear.none day.rain.none day.snow.none day.thunder.none day.windy.none day.hot.none dusk.clear.none night.clear.none \
+                       day.clear.easter dusk.clear.halloween night.snow.christmas day.snow.christmas night.clear.newYear day.clear.valentine day.clear.pancakeDay day.clear.yourBirthday day.clear.special-salmon day.clear.special-cake; do
+                IFS=. read -r K W O <<< "$S"
+                pic "scene-$S" -PCScreen gallery -PCPass 1 -PCSky $K -PCWeather $W -PCOccasion $O
+              done
+            fi
+            TEST_RUNNER_SHOTS="$PWD/shots/$L" TEST_RUNNER_SHOTLANG=$L xcodebuild test-without-building -project PixelChicken.xcodeproj \
+              -scheme StoreShots -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" > shots/$L/test-log.txt 2>&1 || tail -n 25 shots/$L/test-log.txt
+          done
+          ls -R shots | head -90
+      - name: Keep the pictures on the branch store-shots
+        if: always()
+        working-directory: shots
+        run: |
+          echo "Store pictures: run ${{ github.run_number }} (${{ github.run_id }}) of ${{ github.sha }}, $(date -u)" > README.md
+          git init -q -b store-shots && git config user.name "Pixel Chicken store" && git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -q -m "Store pictures, run ${{ github.run_number }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" store-shots

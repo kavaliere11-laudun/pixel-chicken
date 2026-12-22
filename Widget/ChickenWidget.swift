@@ -53,6 +53,15 @@ struct Provider: TimelineProvider {
 
     func getTimeline(in context: Context, completion: @escaping (Timeline<ChickenEntry>) -> Void) {
         let cols = WidgetGrid.cols(for: context.family)
+        #if DEBUG
+        if let staged = StagedScene.current(cols: cols) {       // store and QA pictures only, never in a Release build
+            completion(Timeline(entries: (0..<30).map {
+                ChickenEntry(date: .now.addingTimeInterval(Double($0) * 60), state: staged.state, activity: staged.activity, eggs: 3,
+                             name: Store.chickenName, pass: true)
+            }, policy: .never))
+            return
+        }
+        #endif
         Task {
             let manager = CLLocationManager()
             if manager.isAuthorizedForWidgetUpdates, let loc = manager.location {
@@ -96,6 +105,20 @@ struct Provider: TimelineProvider {
         return Timeline(entries: entries, policy: .after(now.addingTimeInterval(refreshAfter)))
     }
 }
+
+#if DEBUG
+/// Test builds only: the scene the store and QA pictures ask the real widgets to show (DebugLaunch `-PCWidget`), as
+/// `sky.weather.occasion`, for example `day.clear.none` or `night.snow.christmas`.
+enum StagedScene {
+    static func current(cols: Int) -> DayPlan.Result? {
+        guard let s = Store.defaults.string(forKey: "qaWidgetScene") else { return nil }
+        let p = s.split(separator: ".").map(String.init)
+        guard p.count == 3, let sky = SkyPhase(rawValue: p[0]), let weather = WeatherKind(rawValue: p[1]),
+              let occasion = Occasion(rawValue: p[2]) else { return nil }
+        return DayPlan.preview(sky: sky, weather: weather, cols: cols, date: .now, occasion: Occasion.Today(occasion: occasion))
+    }
+}
+#endif
 
 // MARK: - Home Screen widget
 

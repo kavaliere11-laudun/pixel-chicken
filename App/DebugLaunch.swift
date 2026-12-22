@@ -1,5 +1,6 @@
 #if DEBUG
 import SwiftUI
+import WidgetKit
 
 /// Test builds only (never in TestFlight or App Store builds, which are Release): launch options that put the app in a
 /// chosen state, so the QA personas (QA/personas.json) can photograph every screen. For example
@@ -20,6 +21,10 @@ enum DebugLaunch {
             if p.count == 4, let m = Int(p[0]), let d = Int(p[1]), let prop = SpecialProp(rawValue: p[2]) {
                 Store.specialDays = [SpecialDay(name: p[3], date: MonthDay(month: m, day: d), prop: prop)]
             }
+        }
+        if let scene = arg("PCWidget") {                  // what the real widgets show (StagedScene, in the widget)
+            Store.defaults.set(scene, forKey: "qaWidgetScene")
+            WidgetCenter.shared.reloadAllTimelines()
         }
         if let pass = arg("PCPass") { Store.hasCoopPass = pass == "1" }
         if let lat = arg("PCLat").flatMap(Double.init), let lon = arg("PCLon").flatMap(Double.init) {

@@ -147,7 +147,30 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(BUNDLE_PREFIX).pixelchicken.tests
         GENERATE_INFOPLIST_FILE: YES
+  # Store pictures: puts the real widgets on the simulator's Home and Lock Screens and photographs them (never shipped).
+  StoreShots:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - StoreShots
+    dependencies:
+      - target: PixelChicken
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(BUNDLE_PREFIX).pixelchicken.storeshots
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: PixelChicken
 schemes:
+  StoreShots:
+    build:
+      targets:
+        PixelChicken: all
+        ChickenWidget: all
+        StoreShots: [test]
+    test:
+      config: Debug
+      targets:
+        - StoreShots
   PixelChicken:
     build:
       targets:
