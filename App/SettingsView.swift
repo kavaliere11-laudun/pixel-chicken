@@ -41,15 +41,21 @@ struct SettingsView: View {
                 }
 
                 Section {
-                    Toggle("Celebrate my birthday", isOn: $celebrateBirthday)
-                        .disabled(!pass.owned)
-                    if celebrateBirthday && pass.owned {
-                        MonthDayPicker(value: $birthday)
+                    if pass.owned {
+                        Toggle("Celebrate my birthday", isOn: $celebrateBirthday)
+                        if celebrateBirthday { MonthDayPicker(value: $birthday) }
+                    } else {
+                        // (Audrey, 22 Dec 2026: a greyed switch gave no reason.) The same padlock as the special days.
+                        Button { showPass = true } label: { Label("Celebrate my birthday", systemImage: "lock.fill") }
                     }
                 } header: {
                     Text("Your birthday")
                 } footer: {
-                    Text("Balloons, a party hat and confetti all day.")
+                    if pass.owned {
+                        Text("Balloons, a party hat and confetti all day.")
+                    } else {
+                        Text("Comes with the Coop Pass: balloons, a party hat and confetti all day.")
+                    }
                 }
 
                 Section {
@@ -82,7 +88,11 @@ struct SettingsView: View {
                 } header: {
                     Text("Your special days")
                 } footer: {
-                    Text("A birthday, an anniversary… She'll celebrate it every year.")
+                    if pass.owned {
+                        Text("A birthday, an anniversary… She'll celebrate it every year.")
+                    } else {
+                        Text("Comes with the Coop Pass: a birthday, an anniversary… She'll celebrate it every year.")
+                    }
                 }
 
                 Section("About") {

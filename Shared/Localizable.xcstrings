@@ -221,6 +221,26 @@
         }
       }
     },
+    "Comes with the Coop Pass: a birthday, an anniversary… She'll celebrate it every year.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec le Pass Poulailler : un anniversaire, une date qui compte… Elle la fêtera chaque année."
+          }
+        }
+      }
+    },
+    "Comes with the Coop Pass: balloons, a party hat and confetti all day.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avec le Pass Poulailler : des ballons, un chapeau de fête et des confettis toute la journée."
+          }
+        }
+      }
+    },
     "Cooling off": {
       "localizations": {
         "fr": {
