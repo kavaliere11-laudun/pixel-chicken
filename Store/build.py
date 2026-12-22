@@ -8,7 +8,7 @@ CSS='''
 @font-face{font-family:P;src:url(FONT/jersey-10-latin-400-normal.woff2)}
 *{box-sizing:border-box;margin:0;font-variant-ligatures:none;font-feature-settings:'liga' 0,'clig' 0}body{width:1320px;height:2868px;position:relative;overflow:hidden;font-family:P,sans-serif;color:#fff}
 .b{position:absolute;left:0;width:100%}
-h1{position:absolute;left:30px;right:30px;top:130px;white-space:nowrap;text-align:center;font-size:176px;line-height:.9;letter-spacing:4px;font-weight:400;text-wrap:balance;text-shadow:0 7px 0 rgba(27,27,42,.85),7px 0 0 rgba(27,27,42,.85),-7px 0 0 rgba(27,27,42,.85),0 -7px 0 rgba(27,27,42,.85),7px 7px 0 rgba(27,27,42,.85),-7px 7px 0 rgba(27,27,42,.85),-7px -7px 0 rgba(27,27,42,.85),7px -7px 0 rgba(27,27,42,.85)}
+h1{position:absolute;left:30px;right:30px;top:130px;white-space:nowrap;text-align:center;font-size:176px;line-height:.9;letter-spacing:4px;font-weight:400;text-shadow:0 7px 0 rgba(27,27,42,.85),7px 0 0 rgba(27,27,42,.85),-7px 0 0 rgba(27,27,42,.85),0 -7px 0 rgba(27,27,42,.85),7px 7px 0 rgba(27,27,42,.85),-7px 7px 0 rgba(27,27,42,.85),-7px -7px 0 rgba(27,27,42,.85),7px -7px 0 rgba(27,27,42,.85)}
 .phone{position:absolute;left:50%;transform:translateX(-50%);background:#15151d;border-radius:150px;padding:26px;box-shadow:0 0 0 5px #3b3b4c,0 40px 70px rgba(10,10,30,.35)}
 .phone img{display:block;width:100%;border-radius:126px}
 .t{position:absolute;image-rendering:pixelated;border-radius:var(--r);box-shadow:0 0 0 10px #1B1B2A,0 26px 0 rgba(27,27,42,.28)}
