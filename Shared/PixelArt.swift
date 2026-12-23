@@ -171,7 +171,7 @@ enum Sprite {
         ".DDDDDDDDDDDDDDDDDDDDDD.",
     ]
     // Occasions
-    static let party: [String] = ["..w..", "..I..", ".IJI.", ".JIJ.", "IJIJI"]
+    static let party: [String] = ["...w...", "...I...", "..IJI..", "..JIJ..", ".IJIJI.", "IJIJIJI"]
     static let crown: [String] = ["Q.Q.Q", "QQQQQ", "QrQeQ"]
     static let witch: [String] = ["...J...", "..JJ...", "..JJJ..", ".JJJJ..", ".JJJJJ.", "QQQQQQQ", "JJJJJJJ"]
     static let glasses: [String] = ["bbbbbb", ".bb.bb"]
@@ -738,7 +738,7 @@ enum SceneRenderer {
         switch o {
         case .specialDay where s.specialProp == .salmon && !s.bowl:
             g.blit(Sprite.salmon, x: 1, y: gy - 5, outline: Palette.outline)
-            g.blit(Sprite.party, x: 4, y: gy - 11, outline: Palette.outline)
+            g.blit(Sprite.party, x: 3, y: gy - 12, outline: Palette.outline)
         case .specialDay where s.specialProp == .cake:
             g.blit(Sprite.cake, x: px, y: gy - 6, outline: Palette.outline)
             if s.tick % 2 == 1 { g.put(px + 3, gy - 7, Palette.color("o")!) }
@@ -797,7 +797,7 @@ enum SceneRenderer {
         switch s.hat {
         case .none: break
         case .santa: wear(Sprite.hat, h)
-        case .party: wear(Sprite.party, (h.x + 1, h.y - 3))
+        case .party: wear(Sprite.party, (h.x, h.y - 4))
         case .crown: wear(Sprite.crown, (h.x + 1, h.y - 1))
         case .witch: wear(Sprite.witch, (h.x, h.y - 5))
         }
