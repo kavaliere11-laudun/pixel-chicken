@@ -21,8 +21,8 @@ env:
 jobs:
   check:
     if: "!contains(github.event.head_commit.message, '[testflight]') && !contains(github.event.head_commit.message, '[qa') && !contains(github.event.head_commit.message, '[store')"
-    runs-on: macos-26
-    timeout-minutes: 40
+    runs-on: macos-26-intel      # (the arm Macs were full for hours on 23 Dec 2026; this is a separate pool)
+    timeout-minutes: 80
     permissions:
       contents: write      # (only to put the pictures on the branch check)
     steps:
@@ -66,7 +66,7 @@ jobs:
           done
           tail -n 5 shots/build-log.txt
       - name: Unit tests (QA/../Tests)
-        timeout-minutes: 15
+        timeout-minutes: 30
         run: |
           set -o pipefail
           xcodebuild test -project PixelChicken.xcodeproj -scheme PixelChicken -destination "id=$UDID" \
@@ -74,7 +74,7 @@ jobs:
             || { grep -E "error|failed|XCTAssert" shots/tests-log.txt | head -n 60; exit 1; }
           grep -E "Executed [0-9]+ tests" shots/tests-log.txt | tail -n 1
       - name: Open it in English, then in French
-        timeout-minutes: 10
+        timeout-minutes: 25
         run: |
           APP="$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app"
           ID=$BUNDLE_PREFIX.pixelchicken
@@ -116,8 +116,8 @@ jobs:
   # build number is this workflow's run number.
   testflight:
     if: contains(github.event.head_commit.message, '[testflight]')
-    runs-on: macos-26
-    timeout-minutes: 70
+    runs-on: macos-26-intel      # (the arm Macs were full for hours on 23 Dec 2026; this is a separate pool)
+    timeout-minutes: 110
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
@@ -140,7 +140,7 @@ jobs:
           brew install xcodegen
           xcodegen generate
       - name: Unit tests first (nothing is sent if one fails)
-        timeout-minutes: 20
+        timeout-minutes: 40
         run: |
           UDID=$(xcrun simctl list devices available -j | python3 -c '
           import json, sys

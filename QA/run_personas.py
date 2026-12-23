@@ -66,10 +66,18 @@ def main(app, out):
         for i, scene in enumerate(p["scenes"], 1):
             shot = folder / f"{i:02d}-{scene['name']}.png"
             args = ["-AppleLanguages", f"({p['language']})", "-AppleLocale", p["locale"], *p["settings"], *scene["args"]]
-            simctl("launch", udid, BUNDLE_ID, *args, check=True)
-            time.sleep(7)
-            simctl("io", udid, "screenshot", str(shot), check=True)
-            simctl("terminate", udid, BUNDLE_ID)
+            # A slow Mac may photograph the app before it has drawn anything: an all but empty picture is a small file
+            # (about 80 KB; real scenes are over 100 KB), so it's taken again with a longer wait.
+            for wait in (9, 25, 45):
+                simctl("launch", udid, BUNDLE_ID, *args, check=True)
+                time.sleep(wait)
+                simctl("io", udid, "screenshot", str(shot), check=True)
+                simctl("terminate", udid, BUNDLE_ID)
+                if shot.stat().st_size > 95_000:
+                    break
+                print(f"   {shot.name}: blank after {wait} s", flush=True)
+            else:
+                report.append(f"- **{scene['name']}: still blank after three tries**")
             report.append(f"- {scene['name']}: `{shot.relative_to(out)}`")
             print(f"   {shot.name}", flush=True)
         report.append("")

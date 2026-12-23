@@ -93,6 +93,8 @@ final class CoopPass: ObservableObject {
 struct CoopPassView: View {
     @EnvironmentObject private var pass: CoopPass
     @Environment(\.dismiss) private var dismiss
+    /// The perks' icons grow with the text size, so they need a wider column at the largest sizes.
+    @ScaledMetric(relativeTo: .title2) private var iconWidth: CGFloat = 34
 
     var body: some View {
         NavigationStack {
@@ -185,7 +187,7 @@ struct CoopPassView: View {
             Image(systemName: symbol)
                 .font(.title2)
                 .foregroundStyle(.orange)
-                .frame(width: 34)
+                .frame(width: min(iconWidth, 64))
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.headline)
                 Text(detail).font(.subheadline).foregroundStyle(.secondary)

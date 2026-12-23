@@ -793,7 +793,8 @@ enum SceneRenderer {
         }
         if s.occasion == .aprilFool { wear(Sprite.paperFish, s.frame.fishOffset) }
         if s.glasses, let o = s.frame.glassesOffset { wear(Sprite.glasses, o, outline: false) }
-        let h = s.frame.hatOffset
+        var h = s.frame.hatOffset
+        if s.glasses && s.frame.glassesOffset != nil { h.y += 1 }     // the hat rests on her sunglasses
         switch s.hat {
         case .none: break
         case .santa: wear(Sprite.hat, (h.x, h.y - 1))

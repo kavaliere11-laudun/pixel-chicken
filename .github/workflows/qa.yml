@@ -11,7 +11,7 @@ jobs:
   personas:
     if: contains(github.event.head_commit.message, '[qa')
     runs-on: macos-26-intel      # (the arm Macs were full for hours on 23 Dec 2026; this is a separate pool)
-    timeout-minutes: 90
+    timeout-minutes: 130
     permissions:
       contents: write      # (only to put the pictures on the branch qa-results)
     steps:
@@ -29,7 +29,7 @@ jobs:
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO build > build-log.txt 2>&1 \
             || { grep -E "error:" build-log.txt | head -n 40; exit 1; }
       - name: The personas
-        timeout-minutes: 60
+        timeout-minutes: 100
         env:
           MESSAGE: ${{ github.event.head_commit.message }}
         run: |
