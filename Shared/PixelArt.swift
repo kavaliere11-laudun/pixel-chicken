@@ -247,6 +247,24 @@ enum ChickenFrame: String, Hashable, Codable {
         }
     }
 
+    /// The rows of her red crest (not the wattle under her beak).
+    var crestRows: ClosedRange<Int> {
+        switch self {
+        case .stand, .walk, .pant: return 1...2
+        case .look: return 0...1
+        case .sit: return 3...4
+        case .sleep: return 5...6
+        case .peck: return 8...9
+        }
+    }
+
+    /// Her sprite without the crest: a hat sits right on her head.
+    var spriteUnderHat: [String] {
+        sprite.enumerated().map { y, row in
+            crestRows.contains(y) ? row.replacingOccurrences(of: "R", with: ".") : row
+        }
+    }
+
     /// Top-left of the sunglasses (left-facing sprite coordinates); nil = eyes closed.
     var glassesOffset: (x: Int, y: Int)? {
         switch self {
@@ -765,7 +783,7 @@ enum SceneRenderer {
         let px = chickenPadSide, py = chickenPadTop
         var g = PixelGrid(cols: 16 + 2 * px, rows: 16 + py + 1)
         guard s.visible else { return g }
-        g.blit(s.frame.sprite, x: px, y: py, flipped: s.facingRight, outline: Palette.outline)
+        g.blit(s.hat == .none ? s.frame.sprite : s.frame.spriteUnderHat, x: px, y: py, flipped: s.facingRight, outline: Palette.outline)
 
         /// Draws an accessory given its left-facing offset, mirroring it when she faces right.
         func wear(_ sprite: [String], _ o: (x: Int, y: Int), outline: Bool = true) {
@@ -779,8 +797,8 @@ enum SceneRenderer {
         switch s.hat {
         case .none: break
         case .santa: wear(Sprite.hat, h)
-        case .party: wear(Sprite.party, (h.x + 1, h.y - 4))
-        case .crown: wear(Sprite.crown, (h.x + 1, h.y - 2))
+        case .party: wear(Sprite.party, (h.x + 1, h.y - 3))
+        case .crown: wear(Sprite.crown, (h.x + 1, h.y - 1))
         case .witch: wear(Sprite.witch, (h.x, h.y - 5))
         }
         return g

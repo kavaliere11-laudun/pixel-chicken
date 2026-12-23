@@ -413,8 +413,8 @@ enum LockArt {
 
     /// Draws the chicken with its lowest row on `bottom`; returns its top row.
     @discardableResult
-    static func chicken(_ g: inout PixelGrid, frame: ChickenFrame, facingRight: Bool, x: Int, bottom: Int) -> Int {
-        let art = frame.sprite.map { Array($0) }
+    static func chicken(_ g: inout PixelGrid, frame: ChickenFrame, facingRight: Bool, x: Int, bottom: Int, crest: Bool = true) -> Int {
+        let art = (crest ? frame.sprite : frame.spriteUnderHat).map { Array($0) }
         let top = bottom - SceneRenderer.lowestRow(frame.sprite)
         for (dy, row) in art.enumerated() {
             for dx in 0..<row.count {
@@ -493,33 +493,29 @@ enum LockArt {
         }
     }
 
-    /// The hats in one colour: bright trim (#), a half-strength body (o) and a faint shadow line
-    /// above her head (-), so a hat never melts into the white of her head. `dx`/`dy` are from
-    /// the frame's `hatOffset`; three rows above it is as high as the widget goes when she stands.
+    /// The hats in one colour: bright trim (#) and a half-strength body (o), so a hat never melts
+    /// into the white of her head. They sit right on her head, in place of her crest. `dx`/`dy` are
+    /// from the frame's `hatOffset`; three rows above it is as high as the widget goes when she stands.
     static let hats: [Hat: (art: [String], dx: Int, dy: Int)] = [
         .santa: (["...oooo..",
                   "..oooooo.",
                   ".ooooo.##",
                   ".ooooo.##",
-                  "#######..",
-                  ".-----..."], 0, -3),
+                  "#######.."], 0, -2),
         .party: (["...#...",
                   "...o...",
                   "..o#o..",
                   "..#o#..",
-                  ".o#o#o.",
-                  ".-----."], 0, -3),
+                  ".o#o#o."], 0, -2),
         .crown: (["#..#..#",
                   "##.#.##",
                   "#######",
-                  "#o#o#o#",
-                  ".-----."], 0, -2),
+                  "#o#o#o#"], 0, -1),
         .witch: (["....oo...",
                   "...oo....",
                   "...oooo..",
                   "..#####..",
-                  "ooooooooo",
-                  "..-----.."], -1, -3),
+                  "ooooooooo"], -1, -2),
     ]
 
     static func hat(_ g: inout PixelGrid, _ rows: [String], x: Int, y: Int, flipped: Bool) {
@@ -529,7 +525,6 @@ enum LockArt {
                 switch chars[flipped ? chars.count - 1 - dx : dx] {
                 case "#": g.set(x + dx, y + dy, white(245))
                 case "o": g.set(x + dx, y + dy, white(125))
-                case "-": g.set(x + dx, y + dy, white(70))
                 default: break
                 }
             }
@@ -593,7 +588,7 @@ enum LockArt {
 
         let frame = pose(s)
         let top = (gy - 1) - SceneRenderer.lowestRow(frame.sprite)
-        if !liveChicken { chicken(&g, frame: frame, facingRight: s.facingRight, x: x, bottom: gy - 1) }
+        if !liveChicken { chicken(&g, frame: frame, facingRight: s.facingRight, x: x, bottom: gy - 1, crest: s.hat == .none) }
 
         // Hat
         if let h = hats[s.hat] {

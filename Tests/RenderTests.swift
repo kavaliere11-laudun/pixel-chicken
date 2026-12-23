@@ -39,4 +39,20 @@ final class RenderTests: StoreTestCase {
                                      occasion: Occasion.Today(occasion: .specialDay, prop: .hearts), calendar: london).state
         XCTAssertEqual(hearts.hat, .none)
     }
+
+    /// Under a hat her crest is gone in every pose, and nothing else changes.
+    func testNoCrestUnderAHat() {
+        for frame in [ChickenFrame.stand, .walk, .look, .pant, .peck, .sit, .sleep] {
+            let bare = frame.spriteUnderHat
+            XCTAssertEqual(bare.count, frame.sprite.count)
+            for (y, row) in frame.sprite.enumerated() {
+                if frame.crestRows.contains(y) {
+                    XCTAssertTrue(row.contains("R"), "\(frame) row \(y)")
+                    XCTAssertEqual(bare[y], row.replacingOccurrences(of: "R", with: "."))
+                } else {
+                    XCTAssertEqual(bare[y], row)
+                }
+            }
+        }
+    }
 }
