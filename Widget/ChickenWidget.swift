@@ -479,7 +479,9 @@ enum LockArt {
 
     // MARK: Panorama — two rectangular widgets side by side make one wide scene
 
-    static let panelCols = 44
+    /// The Lock Screen leaves a widget about 144 × 56 pt (156 × 60 on the largest iPhones). At 52 pixels
+    /// across, all 20 rows fit in that height, hats and sun included (at 44, the top three were cut off).
+    static let panelCols = 52
     static let gapCols = 3            // the space iOS leaves between two Lock Screen widgets
     static var panoramaCols: Int { panelCols * 2 + gapCols }
     static let heart = ["XX.XX", "XXXXX", ".XXX.", "..X.."]
@@ -535,8 +537,8 @@ enum LockArt {
     /// the gap between the two widgets: her walk maps onto the left half, then the right half.
     static func panoramaX(_ s: SceneState, activity: Activity) -> Int {
         // Sprite is 16 wide plus a 1px border each side.
-        let leftMin = 1, leftMax = panelCols - 17                       // 1…27
-        let rightMin = panelCols + gapCols + 1, rightMax = panoramaCols - 17  // 48…74
+        let leftMin = 1, leftMax = panelCols - 17                       // 1…35
+        let rightMin = panelCols + gapCols + 1, rightMax = panoramaCols - 17  // 56…90
         switch activity {
         case .wandering:
             let span = (leftMax - leftMin) + (rightMax - rightMin)
