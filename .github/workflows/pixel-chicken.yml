@@ -112,7 +112,7 @@ jobs:
   testflight:
     if: contains(github.event.head_commit.message, '[testflight]')
     runs-on: macos-26
-    timeout-minutes: 50
+    timeout-minutes: 70
     env:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
@@ -134,6 +134,18 @@ jobs:
         run: |
           brew install xcodegen
           xcodegen generate
+      - name: Unit tests first (nothing is sent if one fails)
+        timeout-minutes: 20
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          d = json.load(sys.stdin)["devices"]
+          phones = [x for rt, xs in d.items() if "iOS" in rt for x in xs if x["name"].startswith("iPhone")]
+          print(next((x for x in phones if x["name"] in ("iPhone 17 Pro", "iPhone 17", "iPhone 16 Pro", "iPhone 16")), phones[-1])["udid"])')
+          env -u ASC_KEY_ID -u ASC_ISSUER_ID -u ASC_KEY_P8 xcodebuild test -project PixelChicken.xcodeproj -scheme PixelChicken \
+            -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO > "$RUNNER_TEMP/tests-log.txt" 2>&1 \
+            || { grep -E "error|failed|XCTAssert" "$RUNNER_TEMP/tests-log.txt" | head -n 60; exit 1; }
+          grep -E "Executed [0-9]+ tests" "$RUNNER_TEMP/tests-log.txt" | tail -n 1
       - name: Build, sign and send to App Store Connect
         run: |
           set -o pipefail
