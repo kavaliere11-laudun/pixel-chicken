@@ -796,7 +796,7 @@ enum SceneRenderer {
         let h = s.frame.hatOffset
         switch s.hat {
         case .none: break
-        case .santa: wear(Sprite.hat, h)
+        case .santa: wear(Sprite.hat, (h.x, h.y - 1))
         case .party: wear(Sprite.party, (h.x, h.y - 4))
         case .crown: wear(Sprite.crown, (h.x + 1, h.y - 1))
         case .witch: wear(Sprite.witch, (h.x, h.y - 5))
