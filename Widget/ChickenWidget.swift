@@ -493,6 +493,49 @@ enum LockArt {
         }
     }
 
+    /// The hats in one colour: bright trim (#), a half-strength body (o) and a faint shadow line
+    /// above her head (-), so a hat never melts into the white of her head. `dx`/`dy` are from
+    /// the frame's `hatOffset`; three rows above it is as high as the widget goes when she stands.
+    static let hats: [Hat: (art: [String], dx: Int, dy: Int)] = [
+        .santa: (["...oooo..",
+                  "..oooooo.",
+                  ".ooooo.##",
+                  ".ooooo.##",
+                  "#######..",
+                  ".-----..."], 0, -3),
+        .party: (["...#...",
+                  "...o...",
+                  "..o#o..",
+                  "..#o#..",
+                  ".o#o#o.",
+                  ".-----."], 0, -3),
+        .crown: (["#..#..#",
+                  "##.#.##",
+                  "#######",
+                  "#o#o#o#",
+                  ".-----."], 0, -2),
+        .witch: (["....oo...",
+                  "...oo....",
+                  "...oooo..",
+                  "..#####..",
+                  "ooooooooo",
+                  "..-----.."], -1, -3),
+    ]
+
+    static func hat(_ g: inout PixelGrid, _ rows: [String], x: Int, y: Int, flipped: Bool) {
+        for (dy, row) in rows.enumerated() {
+            let chars = Array(row)
+            for dx in 0..<chars.count {
+                switch chars[flipped ? chars.count - 1 - dx : dx] {
+                case "#": g.set(x + dx, y + dy, white(245))
+                case "o": g.set(x + dx, y + dy, white(125))
+                case "-": g.set(x + dx, y + dy, white(70))
+                default: break
+                }
+            }
+        }
+    }
+
     /// Where she stands in the panorama. She's always fully inside one half — never across
     /// the gap between the two widgets: her walk maps onto the left half, then the right half.
     static func panoramaX(_ s: SceneState, activity: Activity) -> Int {
@@ -553,16 +596,11 @@ enum LockArt {
         if !liveChicken { chicken(&g, frame: frame, facingRight: s.facingRight, x: x, bottom: gy - 1) }
 
         // Hat
-        let hats: [Hat: ([String], Int, Int)] = [
-            .santa: (Sprite.hat, 0, 0), .party: (Sprite.party, 1, -4),
-            .crown: (Sprite.crown, 1, -2), .witch: (Sprite.witch, 0, -5),
-        ]
         if let h = hats[s.hat] {
-            let (hatArt, dx, dy) = h
             let o = frame.hatOffset
-            let w = hatArt[0].count
-            let hx = s.facingRight ? 16 - (o.x + dx) - w : o.x + dx
-            art(&g, hatArt, x: x + hx, y: top + o.y + dy, flipped: s.facingRight, level: 200)
+            let w = h.art[0].count
+            let hx = s.facingRight ? 16 - (o.x + h.dx) - w : o.x + h.dx
+            hat(&g, h.art, x: x + hx, y: top + o.y + h.dy, flipped: s.facingRight)
         }
 
         // Moods and weather
