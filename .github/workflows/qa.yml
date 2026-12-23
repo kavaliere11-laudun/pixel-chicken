@@ -1,6 +1,6 @@
 # The QA personas (QA/PERSONAS.md): a push whose message has [qa] builds the test version of the app and runs the five
 # personas on GitHub's Mac, each on a freshly erased simulator set up like their own phone. [qa:chloe,maddie] runs only
-# those. Every scene's picture goes on the branch qa-results (replaced each time), where Claude reads them. No secrets.
+# those. Each persona has a Mac of its own, so one stuck simulator can't hold up the others. Every scene's picture goes on the branch qa-results (replaced each time), where Claude reads them. No secrets.
 name: QA personas
 on:
   push:
@@ -8,12 +8,26 @@ on:
 permissions:
   contents: read
 jobs:
-  personas:
+  who:
     if: contains(github.event.head_commit.message, '[qa')
+    runs-on: ubuntu-latest
+    outputs:
+      personas: ${{ steps.pick.outputs.personas }}
+    steps:
+      - id: pick
+        env:
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          ONLY=$(printf '%s' "$MESSAGE" | sed -n 's/.*\[qa:\([a-z,]*\)\].*/\1/p')
+          printf '%s' "${ONLY:-chloe,oliver,maddie,kenji,margaret}" | jq -Rc 'split(",")' | sed 's/^/personas=/' >> "$GITHUB_OUTPUT"
+  persona:
+    needs: who
+    strategy:
+      fail-fast: false
+      matrix:
+        persona: ${{ fromJSON(needs.who.outputs.personas) }}
     runs-on: macos-26-intel      # (the arm Macs were full for hours on 23 Dec 2026; this is a separate pool)
-    timeout-minutes: 130
-    permissions:
-      contents: write      # (only to put the pictures on the branch qa-results)
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: The newest Xcode on this Mac
@@ -28,17 +42,29 @@ jobs:
           xcodebuild -project PixelChicken.xcodeproj -scheme PixelChicken -configuration Debug -sdk iphonesimulator \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO build > build-log.txt 2>&1 \
             || { grep -E "error:" build-log.txt | head -n 40; exit 1; }
-      - name: The personas
-        timeout-minutes: 100
-        env:
-          MESSAGE: ${{ github.event.head_commit.message }}
-        run: |
-          ONLY=$(printf '%s' "$MESSAGE" | sed -n 's/.*\[qa:\([a-z,]*\)\].*/\1/p')
-          python3 QA/run_personas.py "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app" qa-shots "$ONLY"
-      - name: Keep the pictures on the branch qa-results
+      - name: The persona
+        timeout-minutes: 65
+        run: python3 QA/run_personas.py "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app" qa-shots "${{ matrix.persona }}"
+      - uses: actions/upload-artifact@v4
         if: always()
-        working-directory: qa-shots
+        with:
+          name: qa-${{ matrix.persona }}
+          path: qa-shots
+  pictures:
+    needs: [who, persona]
+    if: always() && needs.who.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write      # (only to put the pictures on the branch qa-results)
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - name: Keep the pictures on the branch qa-results
         run: |
+          mkdir qa && cd qa
+          for P in ../parts/qa-*; do mv "$P/README.md" "README-${P##*qa-}.md" 2>/dev/null || true; cp -R "$P"/. .; done
+          cat README-*.md > README.md 2>/dev/null || true; rm -f README-*.md
           echo "" >> README.md; echo "Run ${{ github.run_number }} (${{ github.run_id }}) of ${{ github.sha }}, $(date -u)" >> README.md
           git init -q -b qa-results && git config user.name "Pixel Chicken QA" && git config user.email "actions@users.noreply.github.com"
           git add -A && git commit -q -m "QA personas, run ${{ github.run_number }}"
