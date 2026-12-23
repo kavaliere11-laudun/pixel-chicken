@@ -59,6 +59,11 @@ jobs:
             || { grep -E "error:|warning: unre" shots/build-log.txt | head -n 60; tail -n 40 shots/build-log.txt; exit 1; }
           grep -c "warning:" shots/build-log.txt || true
           plutil -p "$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Info.plist" | grep -E "CFBundle(ShortVersionString|Version)" || true
+          APP="$RUNNER_TEMP/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app"
+          for P in "$APP" "$APP/PlugIns/ChickenWidget.appex"; do
+            F=$(plutil -extract UIDeviceFamily json -o - "$P/Info.plist"); echo "device family: $F"
+            [ "$F" = "[1]" ] || { echo "::error::not iPhone only: $P"; exit 1; }
+          done
           tail -n 5 shots/build-log.txt
       - name: Unit tests (QA/../Tests)
         timeout-minutes: 15
@@ -165,6 +170,10 @@ jobs:
           APP="$ARCHIVE/Products/Applications/PixelChicken.app"
           WIDGET="$APP/PlugIns/ChickenWidget.appex"
           test -d "$WIDGET" || { echo "the widget is missing from the app"; exit 1; }
+          for P in "$APP" "$WIDGET"; do
+            F=$(plutil -extract UIDeviceFamily json -o - "$P/Info.plist"); echo "device family: $F"
+            [ "$F" = "[1]" ] || { echo "::error::not iPhone only: $P"; exit 1; }
+          done
           # The entitlement files name the App Group as $(APP_GROUP); Xcode fills it in only when it signs, so here it's
           # written out. The widget first (it's inside the app), then the app.
           sed "s/\$(APP_GROUP)/$APP_GROUP/g" Widget/ChickenWidget.entitlements > "$RUNNER_TEMP/widget.entitlements"
