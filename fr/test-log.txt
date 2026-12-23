@@ -1,0 +1,264 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project PixelChicken.xcodeproj -scheme StoreShots "-only-testing:StoreShots/StoreShots/test1LockScreen" -destination id=FE35E0E6-E9D0-43D9-B622-8DC82794E7D8 -derivedDataPath /Users/runner/work/_temp/dd
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:FE35E0E6-E9D0-43D9-B622-8DC82794E7D8, OS:26.2, name:iPhone 17 Pro Max }
+{ platform:iOS Simulator, arch:x86_64, id:FE35E0E6-E9D0-43D9-B622-8DC82794E7D8, OS:26.2, name:iPhone 17 Pro Max }
+2026-12-23 16:18:59.648819+0000 StoreShots-Runner[19210:68341] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-23 16:19:06.215.
+Test Suite 'StoreShots.xctest' started at 2026-12-23 16:19:06.217.
+Test Suite 'StoreShots' started at 2026-12-23 16:19:06.217.
+Test Case '-[StoreShots.StoreShots test1LockScreen]' started.
+    t =     0.00s Start Test at 2026-12-23 16:19:06.220
+    t =     0.82s Set Up
+    t =     0.83s Open com.audreybellegarde.pixelchicken
+    t =     0.83s     Launch com.audreybellegarde.pixelchicken
+2026-12-23 16:19:07.688 xcodebuild[19041:67340] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-23 16:19:07.688 xcodebuild[19041:67340] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =     5.71s         Setting up automation session
+    t =     8.09s         Wait for com.audreybellegarde.pixelchicken to idle
+    t =    15.52s Pressing Home button
+    t =    21.17s Pressing lock button
+    t =    25.70s Pressing lock button
+    t =    28.95s Pressing Home button
+    t =    32.43s Pressing lock button
+    t =    36.23s Pressing lock button
+    t =    39.74s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =    40.36s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =    40.60s Checking existence of `"editing-done" Any`
+    t =    40.87s Press Application 'com.apple.springboard'[0.50, 0.55] for 2.5 seconds
+    t =    40.87s     Wait for com.apple.springboard to idle
+    t =    40.87s     Find the Application 'com.apple.springboard'
+    t =    40.92s     Check for interrupting elements affecting " " Application
+    t =    40.98s     Synthesize event
+    t =    40.99s         Find the Application 'com.apple.springboard'
+    t =    41.03s         Find the Application 'com.apple.springboard'
+    t =    41.07s         Find the Application 'com.apple.springboard'
+    t =    44.17s     Wait for com.apple.springboard to idle
+    t =    46.57s Checking existence of `Button (First Match)`
+    t =    46.70s Checking existence of `Cell (First Match)`
+    t =    46.77s Checking existence of `Icon (First Match)`
+    t =    46.94s Checking existence of `StaticText (First Match)`
+    t =    47.24s Checking existence of `Other (First Match)`
+    t =    47.82s Checking existence of `Button (First Match)`
+    t =    47.90s Checking existence of `Cell (First Match)`
+    t =    48.04s Checking existence of `Icon (First Match)`
+    t =    48.18s Checking existence of `StaticText (First Match)`
+    t =    48.40s Checking existence of `Other (First Match)`
+    t =    49.09s Checking existence of `Button (First Match)`
+    t =    49.47s Checking existence of `Cell (First Match)`
+    t =    49.79s Checking existence of `Icon (First Match)`
+    t =    49.89s Checking existence of `StaticText (First Match)`
+    t =    50.13s Checking existence of `Other (First Match)`
+    t =    50.96s Checking existence of `Button (First Match)`
+    t =    51.65s Checking existence of `Cell (First Match)`
+    t =    52.24s Checking existence of `Icon (First Match)`
+    t =    52.60s Checking existence of `StaticText (First Match)`
+    t =    52.82s Checking existence of `Other (First Match)`
+    t =    53.46s Checking existence of `Button (First Match)`
+    t =    53.86s Checking existence of `Cell (First Match)`
+    t =    54.11s Checking existence of `Icon (First Match)`
+    t =    54.68s Checking existence of `StaticText (First Match)`
+    t =    56.06s Find the StaticText (First Match)
+    t =    57.03s Tap "Personnaliser" StaticText
+    t =    57.03s     Wait for com.apple.springboard to idle
+    t =    57.42s     Find the "Personnaliser" StaticText
+    t =    57.73s     Check for interrupting elements affecting "Personnaliser" StaticText
+    t =    57.93s         Wait for com.apple.PosterBoard to idle
+    t =    59.08s     Synthesize event
+    t =    59.61s     Wait for com.apple.springboard to idle
+    t =    62.04s Waiting 5.0s for "editing-done" Any to exist
+    t =    63.11s     Checking `Expect predicate `existsNoRetry == 1` for object "editing-done" Any`
+    t =    63.14s         Checking existence of `"editing-done" Any`
+    t =    67.74s     Checking existence of `"editing-done" Any`
+    t =    69.09s Checking existence of `"editing-done" Any`
+    t =    70.13s Checking existence of `"editing-done" Any`
+    t =    70.95s Checking existence of `"editing-done" Any`
+    t =    71.61s Checking existence of `"editing-done" Any`
+    t =    76.57s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =    87.66s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =    88.02s Tap Application 'com.apple.springboard'[0.50, 0.80]
+    t =    88.02s     Wait for com.apple.springboard to idle
+    t =    88.03s     Find the Application 'com.apple.springboard'
+    t =    88.23s     Check for interrupting elements affecting " " Application
+    t =    88.28s         Wait for com.apple.PosterBoard to idle
+    t =    88.47s     Synthesize event
+    t =    88.51s         Find the Application 'com.apple.springboard'
+    t =    88.74s         Find the Application 'com.apple.springboard'
+    t =    89.01s         Find the Application 'com.apple.springboard'
+    t =    89.64s     Wait for com.apple.springboard to idle
+    t =    94.57s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =    99.43s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =    99.66s Checking existence of `Any (First Match)`
+    t =    99.81s Find the Any (First Match)
+    t =   100.19s Find the Application 'com.apple.springboard'
+    t =   100.45s Find the "Pixel Chicken" Cell
+    t =   100.85s Tap "Pixel Chicken" Cell[0.50, 0.50]
+    t =   100.85s     Wait for com.apple.springboard to idle
+    t =   100.86s     Find the "Pixel Chicken" Cell
+    t =   101.37s     Check for interrupting elements affecting "Pixel Chicken" Cell
+    t =   101.41s         Wait for com.apple.PosterBoard to idle
+    t =   101.94s     Synthesize event
+    t =   101.96s         Find the "Pixel Chicken" Cell
+    t =   102.37s         Find the "Pixel Chicken" Cell
+    t =   102.75s         Find the "Pixel Chicken" Cell
+    t =   103.34s     Wait for com.apple.springboard to idle
+    t =   107.01s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   110.05s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   110.72s Checking existence of `Any (First Match)`
+    t =   110.92s Find the Any (First Match)
+    t =   111.22s Find the "Panorama · moitié gauche, Placez les moitiés gauche et droite côte à côte pour une grande scène." Other
+    t =   111.54s Find the Application 'com.apple.springboard'
+    t =   111.80s Press Application 'com.apple.springboard'[0.85, 0.80] for 0.1 seconds, then drag to Application 'com.apple.springboard'[0.20, 0.80] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   111.80s     Wait for com.apple.springboard to idle
+    t =   111.81s     Find the Application 'com.apple.springboard'
+    t =   112.02s     Check for interrupting elements affecting " " Application
+    t =   112.10s         Wait for com.apple.PosterBoard to idle
+    t =   112.50s     Synthesize event
+    t =   112.52s         Find the Application 'com.apple.springboard'
+    t =   112.64s         Find the Application 'com.apple.springboard'
+    t =   112.78s         Find the Application 'com.apple.springboard'
+    t =   112.87s         Find the Application 'com.apple.springboard'
+    t =   112.99s         Find the Application 'com.apple.springboard'
+    t =   114.39s     Wait for com.apple.springboard to idle
+    t =   116.62s Checking existence of `Any (First Match)`
+    t =   117.46s Find the Any (First Match)
+    t =   117.87s Find the "Panorama · moitié gauche, Placez les moitiés gauche et droite côte à côte pour une grande scène." Other
+    t =   118.29s Find the Application 'com.apple.springboard'
+    t =   119.57s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   121.20s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   122.09s Tap Application 'com.apple.springboard'[0.50, 0.71]
+    t =   122.09s     Wait for com.apple.springboard to idle
+    t =   122.23s     Find the Application 'com.apple.springboard'
+    t =   122.72s     Check for interrupting elements affecting " " Application
+    t =   122.74s         Wait for com.apple.PosterBoard to idle
+    t =   122.99s     Synthesize event
+    t =   123.01s         Find the Application 'com.apple.springboard'
+    t =   123.10s         Find the Application 'com.apple.springboard'
+    t =   123.20s         Find the Application 'com.apple.springboard'
+    t =   123.91s     Wait for com.apple.springboard to idle
+    t =   127.61s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   130.19s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   130.50s Checking existence of `Any (First Match)`
+    t =   130.98s Find the Any (First Match)
+    t =   131.89s Find the "Panorama · moitié droite, Placez les moitiés gauche et droite côte à côte pour une grande scène." Other
+    t =   133.12s Find the Application 'com.apple.springboard'
+    t =   133.46s Press Application 'com.apple.springboard'[0.85, 0.80] for 0.1 seconds, then drag to Application 'com.apple.springboard'[0.20, 0.80] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   133.46s     Wait for com.apple.springboard to idle
+    t =   133.49s     Find the Application 'com.apple.springboard'
+    t =   133.63s     Check for interrupting elements affecting " " Application
+    t =   133.66s         Wait for com.apple.PosterBoard to idle
+    t =   134.01s     Synthesize event
+    t =   134.04s         Find the Application 'com.apple.springboard'
+    t =   134.22s         Find the Application 'com.apple.springboard'
+    t =   134.37s         Find the Application 'com.apple.springboard'
+    t =   134.55s         Find the Application 'com.apple.springboard'
+    t =   134.74s         Find the Application 'com.apple.springboard'
+    t =   135.86s     Wait for com.apple.springboard to idle
+    t =   137.90s Checking existence of `Any (First Match)`
+    t =   138.15s Find the Any (First Match)
+    t =   138.42s Find the "Panorama · moitié droite, Placez les moitiés gauche et droite côte à côte pour une grande scène." Other
+    t =   138.89s Find the Application 'com.apple.springboard'
+    t =   139.84s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   141.41s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   141.64s Tap Application 'com.apple.springboard'[0.50, 0.71]
+    t =   141.64s     Wait for com.apple.springboard to idle
+    t =   141.65s     Find the Application 'com.apple.springboard'
+    t =   141.80s     Check for interrupting elements affecting " " Application
+    t =   141.83s         Wait for com.apple.PosterBoard to idle
+    t =   142.22s     Synthesize event
+    t =   142.25s         Find the Application 'com.apple.springboard'
+    t =   142.37s         Find the Application 'com.apple.springboard'
+    t =   142.52s         Find the Application 'com.apple.springboard'
+    t =   142.98s     Wait for com.apple.springboard to idle
+    t =   147.05s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   149.11s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   149.32s Tap Application 'com.apple.springboard'[0.91, 0.48]
+    t =   149.32s     Wait for com.apple.springboard to idle
+    t =   149.34s     Find the Application 'com.apple.springboard'
+    t =   149.44s     Check for interrupting elements affecting " " Application
+    t =   149.47s         Wait for com.apple.PosterBoard to idle
+    t =   149.97s     Synthesize event
+    t =   149.98s         Find the Application 'com.apple.springboard'
+    t =   150.08s         Find the Application 'com.apple.springboard'
+    t =   150.19s         Find the Application 'com.apple.springboard'
+    t =   150.61s     Wait for com.apple.springboard to idle
+    t =   153.45s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   156.41s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   156.72s Press Application 'com.apple.springboard'[0.50, 0.47] for 0.1 seconds, then drag to Application 'com.apple.springboard'[0.50, 0.97] with velocity of 500.00 pixels per second, and then hold for 0.0 seconds 
+    t =   156.72s     Wait for com.apple.springboard to idle
+    t =   156.74s     Find the Application 'com.apple.springboard'
+    t =   156.91s     Check for interrupting elements affecting " " Application
+    t =   156.94s         Wait for com.apple.PosterBoard to idle
+    t =   157.52s     Synthesize event
+    t =   157.54s         Find the Application 'com.apple.springboard'
+    t =   157.70s         Find the Application 'com.apple.springboard'
+    t =   157.81s         Find the Application 'com.apple.springboard'
+    t =   157.95s         Find the Application 'com.apple.springboard'
+    t =   158.05s         Find the Application 'com.apple.springboard'
+    t =   159.77s     Wait for com.apple.springboard to idle
+    t =   161.81s Checking existence of `"editing-done" Any`
+    t =   164.02s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   166.28s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   166.77s Checking existence of `"editing-done" Any`
+    t =   167.48s Tap "editing-done" Any
+    t =   167.48s     Wait for com.apple.springboard to idle
+    t =   167.48s     Find the "editing-done" Any
+    t =   168.19s     Check for interrupting elements affecting "editing-done" Button
+    t =   168.33s         Wait for com.apple.PosterBoard to idle
+    t =   168.81s     Synthesize event
+    t =   169.43s     Wait for com.apple.springboard to idle
+    t =   176.50s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   178.18s Requesting snapshot of accessibility hierarchy for app with pid 15943
+    t =   178.41s Checking existence of `Button (First Match)`
+    t =   178.66s Checking existence of `Cell (First Match)`
+    t =   178.84s Checking existence of `Icon (First Match)`
+    t =   179.08s Checking existence of `StaticText (First Match)`
+    t =   179.26s Checking existence of `Other (First Match)`
+    t =   179.87s Checking existence of `Button (First Match)`
+    t =   180.47s Checking existence of `Cell (First Match)`
+    t =   181.14s Checking existence of `Icon (First Match)`
+    t =   181.29s Checking existence of `StaticText (First Match)`
+    t =   181.48s Checking existence of `Other (First Match)`
+    t =   186.50s Pressing Home button
+    t =   190.34s Open com.audreybellegarde.pixelchicken
+    t =   190.34s     Launch com.audreybellegarde.pixelchicken
+    t =   190.34s         Terminate com.audreybellegarde.pixelchicken:19619
+2026-12-23 16:22:34.799 xcodebuild[19041:67340] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-23 16:22:34.799 xcodebuild[19041:67340] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =   213.62s         Setting up automation session
+    t =   216.36s         Wait for com.audreybellegarde.pixelchicken to idle
+    t =   223.32s Pressing Home button
+    t =   228.84s Pressing lock button
+    t =   233.76s Pressing lock button
+    t =   242.94s Pressing Home button
+    t =   247.04s Open com.audreybellegarde.pixelchicken
+    t =   247.04s     Launch com.audreybellegarde.pixelchicken
+    t =   247.04s         Terminate com.audreybellegarde.pixelchicken:22074
+2026-12-23 16:23:17.507 xcodebuild[19041:67340] [MT] IDELaunchParametersSnapshot: The operation couldn’t be completed. (DebuggerLLDB.DebuggerVersionStore.StoreError error 0.)
+2026-12-23 16:23:17.533 xcodebuild[19041:67340] [MT] IDELaunchParametersSnapshot: no debugger version
+    t =   253.44s         Setting up automation session
+    t =   256.65s         Wait for com.audreybellegarde.pixelchicken to idle
+    t =   263.29s Pressing Home button
+    t =   268.78s Pressing lock button
+    t =   273.95s Pressing lock button
+    t =   282.17s Pressing Home button
+    t =   286.02s Tear Down
+Test Case '-[StoreShots.StoreShots test1LockScreen]' passed (291.387 seconds).
+Test Suite 'StoreShots' passed at 2026-12-23 16:23:57.611.
+	 Executed 1 test, with 0 failures (0 unexpected) in 291.387 (291.394) seconds
+Test Suite 'StoreShots.xctest' passed at 2026-12-23 16:23:57.613.
+	 Executed 1 test, with 0 failures (0 unexpected) in 291.387 (291.396) seconds
+Test Suite 'Selected tests' passed at 2026-12-23 16:23:57.614.
+	 Executed 1 test, with 0 failures (0 unexpected) in 291.387 (291.399) seconds
+2026-12-23 16:24:01.163 xcodebuild[19041:67340] [MT] IDETestOperationsObserverDebug: 313.375 elapsed -- Testing started completed.
+2026-12-23 16:24:01.163 xcodebuild[19041:67340] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-23 16:24:01.164 xcodebuild[19041:67340] [MT] IDETestOperationsObserverDebug: 313.375 sec, +313.375 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/_temp/dd/Logs/Test/Test-StoreShots-2026.12.23_16-18-43-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
