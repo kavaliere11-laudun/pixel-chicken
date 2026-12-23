@@ -1,0 +1,953 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project PixelChicken.xcodeproj -scheme PixelChicken -configuration Debug -sdk iphonesimulator -destination id=CDF303BA-CCBD-4A0B-B61C-30FBBF502EE2 -derivedDataPath /Users/runner/work/_temp/dd CODE_SIGNING_ALLOWED=NO build
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+    SDKROOT = iphonesimulator26.5
+
+2026-12-23 22:05:30.760 xcodebuild[18864:50531]  IDEDownloadableMetalToolchainCoordinator: Failed to remount the Metal Toolchain: Mount failed because of dissent: Mount is still un use. Reason: a device is (already) in use (kDAReturnBusy)
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'PixelChicken' in project 'PixelChicken'
+        ➜ Explicit dependency on target 'ChickenWidget' in project 'PixelChicken'
+    Target 'ChickenWidget' in project 'PixelChicken' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/pixel-chicken/pixel-chicken/App/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build /Users/runner/work/pixel-chicken/pixel-chicken/App/InfoPlist.xcstrings
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Localizable.xcstrings
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcstringstool compile --dry-run --output-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Localizable.xcstrings
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+Build description signature: 2ad352eba917ff6535d8481f107d021c
+Build description path: /Users/runner/work/_temp/dd/Build/Intermediates.noindex/XCBuildData/2ad352eba917ff6535d8481f107d021c.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/pixel-chicken/pixel-chicken/PixelChicken.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/Build/Products
+    cd /Users/runner/work/pixel-chicken/pixel-chicken/PixelChicken.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/Build/Products
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/Build/Intermediates.noindex
+    cd /Users/runner/work/pixel-chicken/pixel-chicken/PixelChicken.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken-fcdd041ac0f79e75b3886b1267d6e2ca-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/pixel-chicken/pixel-chicken/PixelChicken.xcodeproj
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken-fcdd041ac0f79e75b3886b1267d6e2ca-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/pixel-chicken/pixel-chicken/PixelChicken.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/pixel-chicken/pixel-chicken/PixelChicken.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/pixel-chicken/pixel-chicken/PixelChicken.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator
+
+CreateBuildDirectory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/pixel-chicken/pixel-chicken/PixelChicken.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.hmap (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.DependencyStaticMetadataFileList (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.DependencyMetadataFileList (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-project-headers.hmap (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-own-target-headers.hmap (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-generated-files.hmap (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-all-target-headers.hmap (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-all-non-framework-target-headers.hmap (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-DebugDylibPath-normal-x86_64.txt (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-DebugDylibInstallName-normal-x86_64.txt (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-DebugDylibInstallName-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_const_extract_protocols.json (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftFileList (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftConstValuesFileList (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.LinkFileList (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-OutputFileMap.json (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftFileList (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_const_extract_protocols.json (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftConstValuesFileList (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.LinkFileList (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-OutputFileMap.json (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.hmap (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.DependencyStaticMetadataFileList (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.DependencyMetadataFileList (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-project-headers.hmap (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-own-target-headers.hmap (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-generated-files.hmap (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-all-target-headers.hmap (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugEntryPoint-normal-x86_64.txt (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugEntryPoint-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-all-non-framework-target-headers.hmap (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugDylibPath-normal-x86_64.txt (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugDylibPath-normal-x86_64.txt
+
+WriteAuxiliaryFile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugDylibInstallName-normal-x86_64.txt (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    write-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugDylibInstallName-normal-x86_64.txt
+
+MkDir /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PlugIns (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /bin/mkdir -p /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PlugIns
+
+MkDir /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /bin/mkdir -p /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app
+
+MkDir /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /bin/mkdir -p /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+Ld /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/__preview.dylib normal (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -install_name @rpath/ChickenWidget.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_dependency_info.dat -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/__preview.dylib
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/Info.plist /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Info.plist (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-infoPlistUtility /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Info.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/Info.plist
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PrivacyInfo.xcprivacy /Users/runner/work/pixel-chicken/pixel-chicken/Widget/PrivacyInfo.xcprivacy (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/PrivacyInfo.xcprivacy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCZzz.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCZzz.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCZzz.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCSnow.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSnow.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSnow.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCSitW.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitW.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitW.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCSitR.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitR.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitR.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCSitP.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitP.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitP.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCSitO.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitO.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitO.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCSitK.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitK.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitK.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCSitG.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitG.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCSitG.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCRain.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCRain.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCRain.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCPantW.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantW.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantW.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCPantR.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantR.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantR.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCPantP.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantP.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantP.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCPantO.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantO.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantO.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCPantK.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantK.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantK.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCPantG.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantG.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCPantG.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCIdleW.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleW.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleW.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCIdleR.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleR.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleR.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCIdleP.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleP.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleP.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCIdleO.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleO.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleO.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCIdleK.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleK.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleK.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCIdleG.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleG.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCIdleG.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCEatW.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatW.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatW.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCEatR.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatR.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatR.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCEatP.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatP.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatP.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCEatO.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatO.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatO.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCEatK.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatK.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatK.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/PCEatG.ttf /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatG.ttf (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/Widget/Fonts/PCEatG.ttf /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CompileXCStrings /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Localizable.xcstrings (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcstringstool compile --output-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Localizable.xcstrings
+
+CopyStringsFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/fr.lproj/Localizable.strings /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/fr.lproj/Localizable.strings (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/fr.lproj -- /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/fr.lproj/Localizable.strings
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/fr.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftDriver ChickenWidget normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ChickenWidget -Onone @/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -enable-testing -index-store-path /Users/runner/work/_temp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-Swift.h -working-directory /Users/runner/work/pixel-chicken/pixel-chicken -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_SwiftConcurrencyShims-8OC25STAQQGX2Q30TERI81TOG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/SwiftShims-EBFRTLPGGI36TZGFSEQDW5IOU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stddef-18BADA0GFLZAXEF3F4LCG63MA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ActivityKit-COJKLGRJFOJCS1G53D8FM3O5P.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_AvailabilityInternal-5YUOOZRMVUQWOC77RZOJLFRV1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ptrcheck-6CIOXYW10VCXAH5I58SQMLLQM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stdarg-P6Y8Q98885ZT8RJQ64Z2D3MN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stdbool-TXDR6OKF1AQAAPD7HMYGEPF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ptrauth-F1UJ9H0Z6TKVHSXLGRSUBYTW6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/DeveloperToolsSupport-Y88RQXL77HM657ANEZQF7IRJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_float-1AW2KLQ0B70ZK69J1TX4S708N.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_DarwinFoundation1-87XTZOTY6GXUZ4IGJOBYUAR6B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_DarwinFoundation2-4I9LJ3F13F3KTAFQ94YSPUB7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ExtensionFoundation-7FAT7HYHRYZVVP16QYZDNTJYQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_limits-5194DILV4O9FS7H7S8LHC2HFL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stdint-520EFGW1WVK18ZDY5JL18Z78N.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_tgmath-8DYPWLFWUICXRVJ0BP6BNEQWK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/sys_types-DINKOWMDWI0U5UWHSY4EQERDI.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_DarwinFoundation3-30TRQNUH9MKGDP0AINM64LCG7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stdatomic-AD95D9V2ZJEJ63FWGVPL1EFOZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_inttypes-6TD347MC1RNHPLYVOUQTZ24FY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_intrinsics-48Y489B4IMYYFLMQVGCE8HNJF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Darwin-EZDN8KEFMQTBCXPLDFIQ5TH93.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ObjectiveC-8B842W7EGUIOTCQS76ACALBLN.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/MachO-7AV9VZHFKSHFZ5ENZBFE81V9.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/os_object-CFTE7JN72Z30JG3N26BK9U63W.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/os_workgroup-C5BLU60ZJHBXHK9WGNIMVOOB1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/simd-C0RSOG7KW7YKA82FBV2YTMD5Q.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Dispatch-C8EAR9CFQQDA3TZYXTA4H5U27.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreFoundation-B60N7H43LNLBXXIDUM74NIBJY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/dnssd-3IBXIWFNTZ5OYEV2KDGA1ZN3B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/XPC-4WNV4EEAFYD4Z1UVLUIJ286EX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/os-5CLAJ74H44ZFFETZZHN35NLBP.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreGraphics-EXDL43LNHV7KD5ECR6RQ0Q8MG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Security-COCAEIY8Y6786JJEAYYC0A7I4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CFNetwork-D3PH8ZVI9B4HU7767QWD1PUM4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreText-CL92ATIEUCUFPFA59BCUX1BQ6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ImageIO-15A2CDD2961D0B208DMOTEQ59.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Foundation-VWFAN9OY6YURXBI9N6DARY1Z.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Spatial-3QX5RB00LMSLSOS7IVR53WP5L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Accessibility-D01BA82H24S888VN0WFW01YVJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/UIUtilities-82ZPW7YO05RCV1VL766E7R5K3.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/OSLog-AVSFAOZI1Y4EDZYEEVXVY4BSL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreData-6R3CYJGSVUM77SE90NCVCYN9V.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/BackgroundAssets-67JLF31MXJQQJ3TOZQQD538S7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/LocalAuthentication-C8CL05DTFZ3BMLJKYREEXDVR5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Network-1PSS0FBXXV1EJ9MWOJSJY1E5S.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/IOSurface-6ZQ3BGUUFJ5N823ELKDR1LMDT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/RelevanceKit-1KWH8OI9Z3BMCMVVKHL1B8A6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreTransferable-8WQU43G5KK7PFLA7H80CVJVT6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/DataDetection-DD7EV8BANHHOY5Z23HER16OGY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Metal-8RMGJUFVCMHBKY9D3FXLAEBNU.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/UniformTypeIdentifiers-AYCW7SPPCUHVEXKSB549BUP01.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/WidgetKit-37J7Y3GB71Y6C5G6XJUUT4N93.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/AppIntents-3DHPFGY4CL1WIAN88GAIE8JM0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/FileProvider-AFLS3J1FCZSN31BQ12JTZ4113.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreSpotlight-2ZC64SYKYJAQIU2ED91ASPWU1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Symbols-EE7PF79EM5JLFCXH5LG12D0YG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/UserNotifications-CSVL7ZCT5OKZ27C1WACVXY42B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/OpenGLES-WVUEK0E1QCRYIWNI7ZXSXPP5.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_LocationEssentials-BPA4VDF8U9PRM1O818TXPLYM4.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreLocation-90U7547PMA0S8XQHX3AL6ELN7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreVideo-C82GUNDPPU9Y5420P95JRWZ4J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Intents-D081VBW65S3JA54A5QX6QGTXH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreImage-7T4Q5CV3WPQRVSYFP4REAOQ0G.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/QuartzCore-969GTCOR29B2E625PWFDNC4DA.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/SwiftUICore-AWTR72GNJWVR1OA6K6QJ1FI5E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/UIKit-CKRM3L3JY82LNH2RJKATX4GTH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/SwiftUI-QSQ2ENOIZNJG4SK0QWV1V49D.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/StoreKit-BKJOBX15V9IE0JOQSGAWUJYP.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ ChickenWidget (in target 'ChickenWidget' from project 'PixelChicken')
+
+EmitSwiftModule normal x86_64 (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 Compiling\ ChickenBehaviour.swift,\ ChickenWidget.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/ChickenBehaviour.swift /Users/runner/work/pixel-chicken/pixel-chicken/Widget/ChickenWidget.swift (in target 'ChickenWidget' from project 'PixelChicken')
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/ChickenBehaviour.swift (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Widget/ChickenWidget.swift (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 Compiling\ WorldData.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/WorldData.swift (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/WorldData.swift (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 Compiling\ Occasions.swift,\ PixelArt.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Occasions.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/PixelArt.swift (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Occasions.swift (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/PixelArt.swift (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 Compiling\ Settings.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Settings.swift (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Settings.swift (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for ChickenWidget (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftDriver\ Compilation\ Requirements ChickenWidget normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ChickenWidget -Onone @/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -enable-testing -index-store-path /Users/runner/work/_temp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-Swift.h -working-directory /Users/runner/work/pixel-chicken/pixel-chicken -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling WorldData.swift (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources/ChickenWidget-Swift.h /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-Swift.h (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-swiftHeaderTool -arch x86_64 /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-Swift.h -o /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources/ChickenWidget-Swift.h
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftmodule (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftmodule /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftdoc (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftdoc /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.abi.json (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.abi.json /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftsourceinfo (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftsourceinfo /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+MkDir /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/unthinned (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /bin/mkdir -p /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/thinned (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /bin/mkdir -p /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/pixel-chicken/pixel-chicken/App/Assets.xcassets (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/pixel-chicken/pixel-chicken/App/Assets.xcassets --compile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 18.0 --platform iphonesimulator --bundle-identifier com.audreybellegarde.pixelchicken --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app /Users/runner/work/pixel-chicken/pixel-chicken/App/Assets.xcassets (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/pixel-chicken/pixel-chicken/App/Assets.xcassets --compile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,1 --filter-for-device-os-version 26.2 --development-region en --target-device iphone --minimum-deployment-target 18.0 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Settings.swift (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftDriver PixelChicken normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PixelChicken -Onone @/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-Swift.h -working-directory /Users/runner/work/pixel-chicken/pixel-chicken -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling Occasions.swift, PixelArt.swift (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_StoreKit_SwiftUI-D51WMLUR2CCJCFMW3KRXMGM4M.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_SwiftConcurrencyShims-E71AEZ3R803B9BMGA81AHR2UG.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stdbool-1FKT4FEU8F8ERH0VCR2MS6U5R.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ptrcheck-77OROT6XJYNQIO8L09P05BO7J.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stddef-95VYNZ455Z9TBHB155KIJ71M6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/DeveloperToolsSupport-7F9BAPZGTP4620BMW4K32URMS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stdarg-BSE98IU4PL2ZTAP5AM22LIP84.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/SwiftShims-6PMCY7PUG5KKRCTC2GVKJR5II.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_AvailabilityInternal-85LIUNZ9JWWZTQZHBJOM32WRR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_float-1VEFZ9IL6WIFPDHYH2O51Q622.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ptrauth-47DN6A5E69BKZ4GR9QUHJWY58.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_DarwinFoundation1-EVRQAYA1Y776GE65K1XA0AQCT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ActivityKit-ETS8CGG94SP46TQZE4FQIV4TM.pcm
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ChickenBehaviour.swift, ChickenWidget.swift (in target 'ChickenWidget' from project 'PixelChicken')
+
+SwiftDriver\ Compilation ChickenWidget normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name ChickenWidget -Onone @/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -enable-testing -index-store-path /Users/runner/work/_temp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-Swift.h -working-directory /Users/runner/work/pixel-chicken/pixel-chicken -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/ChickenWidget.debug.dylib normal (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/_temp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.LinkFileList -install_name @rpath/ChickenWidget.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/../../Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_dependency_info.dat -fapplication-extension -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.swiftmodule @/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget-linker-args.resp -Xlinker -alias -Xlinker _NSExtensionMain -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/ChickenWidget.debug.dylib
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_DarwinFoundation2-EIF3APDOI39ECYZFX4GHMFFGQ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_limits-9NMCT5AFGDJTLJP5XDK9NCDL1.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ExtensionFoundation-9T0E0LEXEYDZFSGHPQQ62QX56.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stdint-EHIX350KT9YOXAHL9HXGZMBOV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/sys_types-7YAO1FPLCNUGLM0OVTHIRTMVF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_tgmath-2OFTZT3FL8W94QOBRN75TML5B.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_DarwinFoundation3-DHM10IMHJT53IPYJP8YOEE4A2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_stdatomic-21ZLZUEITEOVHJZPHXS4VFS74.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_inttypes-1H6T86POYMHZ1NOSHCS0E4WZW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_Builtin_intrinsics-BAL3SM8JOZZHRTB4S9EZ3S7BV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Darwin-A2NNJWZKZW0AOBTGIM0GCW86N.pcm
+
+ConstructStubExecutorLinkFileList /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-ExecutorLinkFileList-normal-x86_64.txt (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    construct-stub-executor-link-file-list /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/ChickenWidget.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'ChickenWidget' from project 'PixelChicken')
+
+Ld /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/ChickenWidget normal (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/../../Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_entry -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugEntryPoint-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget-ExecutorLinkFileList-normal-x86_64.txt /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/ChickenWidget.debug.dylib -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/ChickenWidget
+
+ExtractAppIntentsMetadata (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name ChickenWidget --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 18.0 --bundle-identifier com.audreybellegarde.pixelchicken.widget --output /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex --target-triple x86_64-apple-ios18.0-simulator --binary-file /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/ChickenWidget --dependency-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftFileList --metadata-file-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/Objects-normal/x86_64/ChickenWidget.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-23 22:07:01.499 appintentsmetadataprocessor[21609:56927] Starting appintentsmetadataprocessor export
+2026-12-23 22:07:01.714 appintentsmetadataprocessor[21609:56927] Writing Metadata.appintents
+2026-12-23 22:07:01.714 appintentsmetadataprocessor[21609:56927] Metadata root: /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/Metadata.appintents
+
+AppIntentsSSUTraining (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/Info.plist --temp-dir-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ssu --bundle-id com.audreybellegarde.pixelchicken.widget --product-path /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex --extracted-metadata-path /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/Metadata.appintents --metadata-file-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/ChickenWidget.build/ChickenWidget.DependencyMetadataFileList --source-file /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex/Info.plist --archive-ssu-assets
+2026-12-23 22:07:01.900 appintentsnltrainingprocessor[21614:56944] Parsing options for appintentsnltrainingprocessor
+2026-12-23 22:07:01.902 appintentsnltrainingprocessor[21614:56944] Starting AppIntents SSU YAML Generation
+2026-12-23 22:07:01.946 appintentsnltrainingprocessor[21614:56944] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+Touch /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex (in target 'ChickenWidget' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /usr/bin/touch -c /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex
+
+CpResource /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PrivacyInfo.xcprivacy /Users/runner/work/pixel-chicken/pixel-chicken/App/PrivacyInfo.xcprivacy (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/pixel-chicken/pixel-chicken/App/PrivacyInfo.xcprivacy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app
+
+Ld /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/__preview.dylib normal (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -install_name @rpath/PixelChicken.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_dependency_info.dat -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/__preview.dylib
+
+CompileXCStrings /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/ /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Localizable.xcstrings (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcstringstool compile --output-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Localizable.xcstrings
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/MachO-CRHWTYLNSEZTHZOG87XU6ETDE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ObjectiveC-421GTEXHJ0UOB7UA4QMJUJ3IL.pcm
+
+CopyStringsFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/fr.lproj/Localizable.strings /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/fr.lproj/Localizable.strings (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/fr.lproj -- /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/fr.lproj/Localizable.strings
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/fr.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PixelChicken' from project 'PixelChicken')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/os_object-1Y7KM9O34Y1C6V9LMP5DGTZHO.pcm
+
+CompileXCStrings /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/ /Users/runner/work/pixel-chicken/pixel-chicken/App/InfoPlist.xcstrings (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcstringstool compile --output-directory /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build /Users/runner/work/pixel-chicken/pixel-chicken/App/InfoPlist.xcstrings
+
+CopyStringsFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/fr.lproj/InfoPlist.strings /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/fr.lproj/InfoPlist.strings (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/fr.lproj -- /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/fr.lproj/InfoPlist.strings
+/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/fr.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PixelChicken' from project 'PixelChicken')
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/os_workgroup-UF79W8LJBLLUHCGR7ERVPNCZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/simd-BYVAYEMIHQ704XSHF429POADY.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Dispatch-636GJHQU987Z38A3TAIADJQJS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/dnssd-DHAQCOZEW1IBG64OJ22Q1RWUT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreFoundation-87BWYFAAW37Y4BL862BX4G4IJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/XPC-AGBWYSMLQZAUG53D55EU8EJTC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/os-EIDHR8WTMTPRSRSWXDVOZGRKJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreGraphics-9A6RUHTIQIP20XREVW2C8ZC9L.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Security-2IU9GKO51CRVZV7EZ97QEIC43.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CFNetwork-2EHJT4X1J0EY0R6KM8OV2QKOM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreText-DFXSL03AU1BUJDEJWJLQN6WNJ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/ImageIO-8OH0FM32J6R5O8UJH7PBMHZWC.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Foundation-EQALX4Z74V8IUJKEWXNVTCKPR.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Spatial-BMOY1J35436IRNSM54NV2NQPW.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/_LocationEssentials-ZALXOVNOCH0K8UTCNZXETEO0.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/UIUtilities-AF55T1T5CLZBKGA53EDCROOOF.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/LocalAuthentication-DDS4BWE35THPDTWCINQLJMMMX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreData-83M5XWJRWVGHL8NHGXJS303WM.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/IOSurface-F4RSC1YO5K9ALLXAZOGIRTKPS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/BackgroundAssets-AXQRUM9HH9S8RZ38LKFHVI7HK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/UniformTypeIdentifiers-9NEB7ME9QBYCRZ1IMUYUEEKA7.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/OpenGLES-335DP6FL71N0IMPYKHY3QEH7E.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/WidgetKit-1Z1ILIUIVENYKWAQYTHWCCMBV.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreSpotlight-EZX39JUWMMRHTXDL7T2U3SF0X.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/FileProvider-4HUH2RY1I8UXW2SFTAS6JUPZS.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreLocation-1VFTW0K2CQKJ92OZTHD6PI501.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Network-CUOLI24LYWTC0X9PW2ALXVF68.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Metal-5BQE544IFWPEPGMSITVB2DDJT.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/UserNotifications-BHX995J8YFM5M55UZ1RHXGWWE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/AppIntents-8KAA2ECI9QU0XS35TUKUU20HX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/OSLog-B3AYHLOH65CKUM8CH9HCK87TD.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Intents-44NACX92RS642A9FRTQK0OLDK.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Symbols-1DS5NTNDOZAPZVXUEHGGRN2N6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreTransferable-1X004D85D5KCUMVJG0S3QAHVH.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/Accessibility-TCY20NUE6M826IWX44GWEDW2.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreVideo-EVNZQN5PMDV4KJAMOD0G8C6RE.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/DataDetection-40Z9VUUP3UNQ6VEL91MEWNXJZ.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/RelevanceKit-8FDO0Q7GH2ZVUZ7WU45BI9SZL.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/CoreImage-6EDKA05ZXQ1GK950ZS9AZT0SO.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/QuartzCore-BAWDSZFK2J9NUKO7LUTT1NG3N.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/SwiftUICore-B2WLNA5ZTQF8HZZ0A2C1K8SM6.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/UIKit-7BTV34TKPQV68HCDJV3WSFK1H.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/SwiftUI-4WFQ4VIVVM6VY6W4S8VN1VNEX.pcm
+
+SwiftExplicitDependencyGeneratePcm x86_64 /Users/runner/work/_temp/dd/ModuleCache.noindex/StoreKit-2BM1GMH9UZP2MFFY6RZF4H2WY.pcm
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ PixelChicken (in target 'PixelChicken' from project 'PixelChicken')
+EmitSwiftModule normal x86_64 (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 Compiling\ DebugLaunch.swift,\ Occasions.swift,\ PixelArt.swift /Users/runner/work/pixel-chicken/pixel-chicken/App/DebugLaunch.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Occasions.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/PixelArt.swift (in target 'PixelChicken' from project 'PixelChicken')
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/App/DebugLaunch.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Occasions.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/PixelArt.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 Compiling\ AgeCheck.swift,\ ChickenBehaviour.swift,\ CoopPass.swift /Users/runner/work/pixel-chicken/pixel-chicken/App/AgeCheck.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/ChickenBehaviour.swift /Users/runner/work/pixel-chicken/pixel-chicken/App/CoopPass.swift (in target 'PixelChicken' from project 'PixelChicken')
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/App/AgeCheck.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/ChickenBehaviour.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/App/CoopPass.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 Compiling\ PixelChickenApp.swift,\ Settings.swift,\ SettingsView.swift /Users/runner/work/pixel-chicken/pixel-chicken/App/PixelChickenApp.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Settings.swift /Users/runner/work/pixel-chicken/pixel-chicken/App/SettingsView.swift (in target 'PixelChicken' from project 'PixelChicken')
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/App/PixelChickenApp.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/Settings.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/App/SettingsView.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+LinkAssetCatalog /Users/runner/work/pixel-chicken/pixel-chicken/App/Assets.xcassets (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-linkAssetCatalog --thinned /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app --plist-output /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/AppIcon60x60@2x.png (in target 'PixelChicken' from project 'PixelChicken')
+note: Emplaced /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Assets.car (in target 'PixelChicken' from project 'PixelChicken')
+note: Emplaced /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/AppIcon76x76@2x~ipad.png (in target 'PixelChicken' from project 'PixelChicken')
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for PixelChicken (in target 'PixelChicken' from project 'PixelChicken')
+
+SwiftDriver\ Compilation\ Requirements PixelChicken normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PixelChicken -Onone @/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-Swift.h -working-directory /Users/runner/work/pixel-chicken/pixel-chicken -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal x86_64 Compiling\ WorldData.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/pixel-chicken/pixel-chicken/Shared/WorldData.swift /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'PixelChicken' from project 'PixelChicken')
+
+SwiftCompile normal x86_64 /Users/runner/work/pixel-chicken/pixel-chicken/Shared/WorldData.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftCompile normal x86_64 /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/PixelChicken-Swift.h /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-Swift.h (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-swiftHeaderTool -arch x86_64 /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-Swift.h -o /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/PixelChicken-Swift.h
+
+SwiftDriverJobDiscovery normal x86_64 Compiling WorldData.swift, GeneratedAssetSymbols.swift (in target 'PixelChicken' from project 'PixelChicken')
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.swiftmodule/x86_64-apple-ios-simulator.swiftmodule /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftmodule (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftmodule /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.swiftmodule/x86_64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.swiftmodule/x86_64-apple-ios-simulator.swiftdoc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftdoc (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftdoc /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.swiftmodule/x86_64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.swiftmodule/x86_64-apple-ios-simulator.abi.json /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.abi.json (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.abi.json /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.swiftmodule/x86_64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftsourceinfo (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftsourceinfo /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling DebugLaunch.swift, Occasions.swift, PixelArt.swift (in target 'PixelChicken' from project 'PixelChicken')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling AgeCheck.swift, ChickenBehaviour.swift, CoopPass.swift (in target 'PixelChicken' from project 'PixelChicken')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PixelChickenApp.swift, Settings.swift, SettingsView.swift (in target 'PixelChicken' from project 'PixelChicken')
+
+SwiftDriver\ Compilation PixelChicken normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PixelChicken -Onone @/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target x86_64-apple-ios18.0-simulator -g -module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/_temp/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -c -j4 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-generated-files.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-project-headers.hmap -Xcc -I/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources-normal/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources/x86_64 -Xcc -I/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-Swift.h -working-directory /Users/runner/work/pixel-chicken/pixel-chicken -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PixelChicken.debug.dylib normal (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/_temp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.LinkFileList -install_name @rpath/PixelChicken.debug.dylib -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.swiftmodule @/Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PixelChicken.debug.dylib
+
+ConstructStubExecutorLinkFileList /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-ExecutorLinkFileList-normal-x86_64.txt (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    construct-stub-executor-link-file-list /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PixelChicken.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-ExecutorLinkFileList-normal-x86_64.txt
+note: Using stub executor library with Swift entry point. (in target 'PixelChicken' from project 'PixelChicken')
+
+Ld /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PixelChicken normal (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-ios18.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-DebugDylibPath-normal-x86_64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-DebugDylibInstallName-normal-x86_64.txt -Xlinker -filelist -Xlinker /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken-ExecutorLinkFileList-normal-x86_64.txt /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PixelChicken.debug.dylib -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PixelChicken
+
+Copy /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PlugIns/ChickenWidget.appex /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks -remove-static-executable /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/ChickenWidget.appex /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PlugIns
+
+ProcessInfoPlistFile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Info.plist /Users/runner/work/pixel-chicken/pixel-chicken/App/Info.plist (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-infoPlistUtility /Users/runner/work/pixel-chicken/pixel-chicken/App/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PlugIns/ChickenWidget.appex -o /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name PixelChicken --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 18.0 --bundle-identifier com.audreybellegarde.pixelchicken --output /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app --target-triple x86_64-apple-ios18.0-simulator --binary-file /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PixelChicken --dependency-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftFileList --metadata-file-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/Objects-normal/x86_64/PixelChicken.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-23 22:07:30.595 appintentsmetadataprocessor[22222:58320] Starting appintentsmetadataprocessor export
+2026-12-23 22:07:30.629 appintentsmetadataprocessor[22222:58320] Extracted no relevant App Intents symbols, skipping writing output
+
+CopySwiftLibs /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PixelChicken.debug.dylib --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Frameworks --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PlugIns --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/SystemExtensions --scan-folder /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ValidateEmbeddedBinary /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PlugIns/ChickenWidget.appex (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/PlugIns/ChickenWidget.appex -info-plist-path /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Info.plist
+
+AppIntentsSSUTraining (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Info.plist --temp-dir-path /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/ssu --bundle-id com.audreybellegarde.pixelchicken --product-path /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app --extracted-metadata-path /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Metadata.appintents --metadata-file-list /Users/runner/work/_temp/dd/Build/Intermediates.noindex/PixelChicken.build/Debug-iphonesimulator/PixelChicken.build/PixelChicken.DependencyMetadataFileList --source-file /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app/Info.plist --archive-ssu-assets
+2026-12-23 22:07:30.677 appintentsnltrainingprocessor[22224:58324] Parsing options for appintentsnltrainingprocessor
+2026-12-23 22:07:30.679 appintentsnltrainingprocessor[22224:58324] Starting AppIntents SSU YAML Generation
+2026-12-23 22:07:30.679 appintentsnltrainingprocessor[22224:58324] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app
+
+Validate /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    builtin-validationUtility /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app (in target 'PixelChicken' from project 'PixelChicken')
+    cd /Users/runner/work/pixel-chicken/pixel-chicken
+    /usr/bin/touch -c /Users/runner/work/_temp/dd/Build/Products/Debug-iphonesimulator/PixelChicken.app
+
+** BUILD SUCCEEDED **
+
