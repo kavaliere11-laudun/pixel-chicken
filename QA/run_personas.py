@@ -50,7 +50,7 @@ def photograph(p, udid, scene, args, shot, report):
     """One scene. An all but empty picture is a small file (about 80 KB; real scenes are over 100 KB): then what the app
     is doing is written down (so a real hang can't pass for a slow Mac) and it's taken again with a longer wait. If the
     simulator itself stops answering, it's restarted."""
-    for wait in (9, 25, 45, 60):
+    for wait in (20, 35, 50, 60):
         try:
             launched = simctl("launch", udid, BUNDLE_ID, *args, check=True, timeout=180).stdout
             time.sleep(wait)
